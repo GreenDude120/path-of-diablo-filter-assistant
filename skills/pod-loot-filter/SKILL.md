@@ -15,6 +15,7 @@ Read the relevant bundled references before generating or auditing filters:
 - `references/idioms.md` — patterns and ordering conventions from community filters.
 - `references/validation.md` — static validation checklist and known uncertainties.
 - `tools/pod_filter_lookups.json` — lookup data for identifiers, substitutions, styles, and seed item codes.
+- `tools/item_stat_cost_names.json` — complete ItemStatCost stat-ID→name table (`id`, `stat` key, resolved `name`); consult it before asserting what a stat id means.
 - `tools/PoD Loot Filter Editor Syntax Highlighting Spec.md` — detailed tokenizer/highlighting specification and known open questions.
 - `tools/pod_filter_tokenizer.py` — reference tokenizer implementation.
 - `examples/` — example filters. Treat examples as illustrations, not authoritative language definitions.

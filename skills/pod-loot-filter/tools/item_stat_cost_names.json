@@ -1,0 +1,1702 @@
+[
+ {
+  "id": 0,
+  "stat": "strength",
+  "name": "to Strength"
+ },
+ {
+  "id": 1,
+  "stat": "energy",
+  "name": "to Energy"
+ },
+ {
+  "id": 2,
+  "stat": "dexterity",
+  "name": "to Dexterity"
+ },
+ {
+  "id": 3,
+  "stat": "vitality",
+  "name": "to Vitality"
+ },
+ {
+  "id": 7,
+  "stat": "maxhp",
+  "name": "to Life"
+ },
+ {
+  "id": 9,
+  "stat": "maxmana",
+  "name": "to Mana"
+ },
+ {
+  "id": 11,
+  "stat": "maxstamina",
+  "name": "Maximum Stamina"
+ },
+ {
+  "id": 16,
+  "stat": "item_armor_percent",
+  "name": "Enhanced Defense"
+ },
+ {
+  "id": 17,
+  "stat": "item_maxdamage_percent",
+  "name": "Enhanced Maximum Damage"
+ },
+ {
+  "id": 18,
+  "stat": "item_mindamage_percent",
+  "name": "Enhanced Minimum Damage"
+ },
+ {
+  "id": 19,
+  "stat": "tohit",
+  "name": "to Attack Rating"
+ },
+ {
+  "id": 20,
+  "stat": "toblock",
+  "name": "Increased Chance of Blocking"
+ },
+ {
+  "id": 21,
+  "stat": "mindamage",
+  "name": "to Minimum Damage"
+ },
+ {
+  "id": 22,
+  "stat": "maxdamage",
+  "name": "to Maximum Damage"
+ },
+ {
+  "id": 23,
+  "stat": "secondary_mindamage",
+  "name": "to Minimum Damage"
+ },
+ {
+  "id": 24,
+  "stat": "secondary_maxdamage",
+  "name": "to Maximum Damage"
+ },
+ {
+  "id": 27,
+  "stat": "manarecoverybonus",
+  "name": "Regenerate Mana"
+ },
+ {
+  "id": 28,
+  "stat": "staminarecoverybonus",
+  "name": "Heal Stamina Plus"
+ },
+ {
+  "id": 31,
+  "stat": "armorclass",
+  "name": "Defense"
+ },
+ {
+  "id": 32,
+  "stat": "armorclass_vs_missile",
+  "name": "Defense vs. Missile"
+ },
+ {
+  "id": 33,
+  "stat": "armorclass_vs_hth",
+  "name": "Defense vs. Melee"
+ },
+ {
+  "id": 34,
+  "stat": "normal_damage_reduction",
+  "name": "Physical Damage Taken Reduced by"
+ },
+ {
+  "id": 35,
+  "stat": "magic_damage_reduction",
+  "name": "Magic & Elemental Damage Taken Reduced by"
+ },
+ {
+  "id": 36,
+  "stat": "damageresist",
+  "name": "Physical Damage Taken Reduced by"
+ },
+ {
+  "id": 37,
+  "stat": "magicresist",
+  "name": "Magic Resist"
+ },
+ {
+  "id": 38,
+  "stat": "maxmagicresist",
+  "name": "to Maximum Magic Resist"
+ },
+ {
+  "id": 39,
+  "stat": "fireresist",
+  "name": "Fire Resist"
+ },
+ {
+  "id": 40,
+  "stat": "maxfireresist",
+  "name": "to Maximum Fire Resist"
+ },
+ {
+  "id": 41,
+  "stat": "lightresist",
+  "name": "Lightning Resist"
+ },
+ {
+  "id": 42,
+  "stat": "maxlightresist",
+  "name": "to Maximum Lightning Resist"
+ },
+ {
+  "id": 43,
+  "stat": "coldresist",
+  "name": "Cold Resist"
+ },
+ {
+  "id": 44,
+  "stat": "maxcoldresist",
+  "name": "to Maximum Cold Resist"
+ },
+ {
+  "id": 45,
+  "stat": "poisonresist",
+  "name": "Poison Resist"
+ },
+ {
+  "id": 46,
+  "stat": "maxpoisonresist",
+  "name": "to Maximum Poison Resist"
+ },
+ {
+  "id": 48,
+  "stat": "firemindam",
+  "name": "to Minimum Fire Damage"
+ },
+ {
+  "id": 49,
+  "stat": "firemaxdam",
+  "name": "to Maximum Fire Damage"
+ },
+ {
+  "id": 50,
+  "stat": "lightmindam",
+  "name": "to Minimum Lightning Damage"
+ },
+ {
+  "id": 51,
+  "stat": "lightmaxdam",
+  "name": "to Maximum Lightning Damage"
+ },
+ {
+  "id": 52,
+  "stat": "magicmindam",
+  "name": "+%d magic damage"
+ },
+ {
+  "id": 53,
+  "stat": "magicmaxdam",
+  "name": "+%d magic damage"
+ },
+ {
+  "id": 54,
+  "stat": "coldmindam",
+  "name": "to Minimum Cold Damage"
+ },
+ {
+  "id": 55,
+  "stat": "coldmaxdam",
+  "name": "to Maximum Cold Damage"
+ },
+ {
+  "id": 57,
+  "stat": "poisonmindam",
+  "name": "to Minimum Poison Damage"
+ },
+ {
+  "id": 58,
+  "stat": "poisonmaxdam",
+  "name": "to Maximum Poison Damage"
+ },
+ {
+  "id": 60,
+  "stat": "lifedrainmindam",
+  "name": "Life stolen per hit"
+ },
+ {
+  "id": 62,
+  "stat": "manadrainmindam",
+  "name": "Mana stolen per hit"
+ },
+ {
+  "id": 73,
+  "stat": "maxdurability",
+  "name": "to Maximum Durability"
+ },
+ {
+  "id": 74,
+  "stat": "hpregen",
+  "name": "Replenish Life per second"
+ },
+ {
+  "id": 75,
+  "stat": "item_maxdurability_percent",
+  "name": "Increase Maximum Durability"
+ },
+ {
+  "id": 76,
+  "stat": "item_maxhp_percent",
+  "name": "Increase Maximum Life"
+ },
+ {
+  "id": 77,
+  "stat": "item_maxmana_percent",
+  "name": "Increase Maximum Mana"
+ },
+ {
+  "id": 78,
+  "stat": "item_attackertakesdamage",
+  "name": "Attacker Takes Damage of"
+ },
+ {
+  "id": 79,
+  "stat": "item_goldbonus",
+  "name": "extra gold from monsters"
+ },
+ {
+  "id": 80,
+  "stat": "item_magicbonus",
+  "name": "better chance of getting magic item"
+ },
+ {
+  "id": 81,
+  "stat": "item_knockback",
+  "name": "Knockback"
+ },
+ {
+  "id": 83,
+  "stat": "item_addclassskills",
+  "name": "to Amazon Skill Levels"
+ },
+ {
+  "id": 85,
+  "stat": "item_addexperience",
+  "name": "to Experience Gained"
+ },
+ {
+  "id": 86,
+  "stat": "item_healafterkill",
+  "name": "Life after each Kill"
+ },
+ {
+  "id": 87,
+  "stat": "item_reducedprices",
+  "name": "Reduces all Vendor Prices"
+ },
+ {
+  "id": 89,
+  "stat": "item_lightradius",
+  "name": "to Light Radius"
+ },
+ {
+  "id": 91,
+  "stat": "item_req_percent",
+  "name": "Requirements"
+ },
+ {
+  "id": 93,
+  "stat": "item_fasterattackrate",
+  "name": "Increased Attack Speed"
+ },
+ {
+  "id": 96,
+  "stat": "item_fastermovevelocity",
+  "name": "Faster Run/Walk"
+ },
+ {
+  "id": 99,
+  "stat": "item_fastergethitrate",
+  "name": "Faster Hit Recovery"
+ },
+ {
+  "id": 102,
+  "stat": "item_fasterblockrate",
+  "name": "Faster Block Rate"
+ },
+ {
+  "id": 105,
+  "stat": "item_fastercastrate",
+  "name": "Faster Cast Rate"
+ },
+ {
+  "id": 108,
+  "stat": "item_restinpeace",
+  "name": "Slain Monsters Rest in Peace"
+ },
+ {
+  "id": 109,
+  "stat": "curse_resistance",
+  "name": "Reduced Curse Duration"
+ },
+ {
+  "id": 110,
+  "stat": "item_poisonlengthresist",
+  "name": "Poison Length Reduced by"
+ },
+ {
+  "id": 111,
+  "stat": "item_normaldamage",
+  "name": "Damage"
+ },
+ {
+  "id": 112,
+  "stat": "item_howl",
+  "name": "Hit Causes Monster To Flee"
+ },
+ {
+  "id": 113,
+  "stat": "item_stupidity",
+  "name": "Hit blinds target"
+ },
+ {
+  "id": 114,
+  "stat": "item_damagetomana",
+  "name": "Damage Taken Gained as Mana when Hit"
+ },
+ {
+  "id": 115,
+  "stat": "item_ignoretargetac",
+  "name": "Ignore Target's Defense"
+ },
+ {
+  "id": 116,
+  "stat": "item_fractionaltargetac",
+  "name": "Target Defense"
+ },
+ {
+  "id": 117,
+  "stat": "item_preventheal",
+  "name": "Prevent Monster Heal"
+ },
+ {
+  "id": 118,
+  "stat": "item_halffreezeduration",
+  "name": "Half Freeze Duration"
+ },
+ {
+  "id": 119,
+  "stat": "item_tohit_percent",
+  "name": "bonus to Attack Rating"
+ },
+ {
+  "id": 120,
+  "stat": "item_damagetargetac",
+  "name": "to Monster Defense Per Hit"
+ },
+ {
+  "id": 121,
+  "stat": "item_demondamage_percent",
+  "name": "Damage to Demons"
+ },
+ {
+  "id": 122,
+  "stat": "item_undeaddamage_percent",
+  "name": "Damage to Undead"
+ },
+ {
+  "id": 123,
+  "stat": "item_demon_tohit",
+  "name": "to Attack Rating against Demons"
+ },
+ {
+  "id": 124,
+  "stat": "item_undead_tohit",
+  "name": "to Attack Rating against Undead"
+ },
+ {
+  "id": 125,
+  "stat": "item_throwable",
+  "name": "Throwable"
+ },
+ {
+  "id": 127,
+  "stat": "item_allskills",
+  "name": "to All Skills"
+ },
+ {
+  "id": 128,
+  "stat": "item_attackertakeslightdamage",
+  "name": "Attacker Takes Lightning Damage of"
+ },
+ {
+  "id": 134,
+  "stat": "item_freeze",
+  "name": "Freezes target"
+ },
+ {
+  "id": 135,
+  "stat": "item_openwounds",
+  "name": "Chance of Open Wounds"
+ },
+ {
+  "id": 136,
+  "stat": "item_crushingblow",
+  "name": "Chance of Crushing Blow"
+ },
+ {
+  "id": 137,
+  "stat": "item_kickdamage",
+  "name": "Kick Damage"
+ },
+ {
+  "id": 138,
+  "stat": "item_manaafterkill",
+  "name": "to Mana after each Kill"
+ },
+ {
+  "id": 139,
+  "stat": "item_healafterdemonkill",
+  "name": "Life after each Demon Kill"
+ },
+ {
+  "id": 141,
+  "stat": "item_deadlystrike",
+  "name": "Deadly Strike"
+ },
+ {
+  "id": 142,
+  "stat": "item_absorbfire_percent",
+  "name": "Fire Absorb"
+ },
+ {
+  "id": 143,
+  "stat": "item_absorbfire",
+  "name": "Fire Absorb"
+ },
+ {
+  "id": 144,
+  "stat": "item_absorblight_percent",
+  "name": "Lightning Absorb"
+ },
+ {
+  "id": 145,
+  "stat": "item_absorblight",
+  "name": "Lightning Absorb"
+ },
+ {
+  "id": 146,
+  "stat": "item_absorbmagic_percent",
+  "name": "Magic Absorb"
+ },
+ {
+  "id": 147,
+  "stat": "item_absorbmagic",
+  "name": "Magic Absorb"
+ },
+ {
+  "id": 148,
+  "stat": "item_absorbcold_percent",
+  "name": "Cold Absorb"
+ },
+ {
+  "id": 149,
+  "stat": "item_absorbcold",
+  "name": "Cold Absorb"
+ },
+ {
+  "id": 150,
+  "stat": "item_slow",
+  "name": "Slows target by"
+ },
+ {
+  "id": 151,
+  "stat": "item_aura",
+  "name": "Level %d %s Aura When Equipped Level %d %s Aura"
+ },
+ {
+  "id": 152,
+  "stat": "item_indesctructible",
+  "name": "Indestructible"
+ },
+ {
+  "id": 153,
+  "stat": "item_cannotbefrozen",
+  "name": "Cannot Be Frozen"
+ },
+ {
+  "id": 154,
+  "stat": "item_staminadrainpct",
+  "name": "Stamina Drain"
+ },
+ {
+  "id": 155,
+  "stat": "item_reanimate",
+  "name": "Reanimate as:"
+ },
+ {
+  "id": 156,
+  "stat": "item_pierce",
+  "name": "Piercing Attack"
+ },
+ {
+  "id": 157,
+  "stat": "item_magicarrow",
+  "name": "Fires Magic Arrows"
+ },
+ {
+  "id": 158,
+  "stat": "item_explosivearrow",
+  "name": "Fires Explosive Arrows or Bolts"
+ },
+ {
+  "id": 179,
+  "stat": "attack_vs_montype",
+  "name": "to Attack Rating versus"
+ },
+ {
+  "id": 180,
+  "stat": "damage_vs_montype",
+  "name": "to Damage versus"
+ },
+ {
+  "id": 188,
+  "stat": "item_addskill_tab",
+  "name": "+%d to Javelin and Spear Skills"
+ },
+ {
+  "id": 195,
+  "stat": "item_skillonattack",
+  "name": "%d%% Chance to cast level %d %s on attack"
+ },
+ {
+  "id": 196,
+  "stat": "item_skillonkill",
+  "name": "%d%% Chance to cast level %d %s when you Kill an Enemy"
+ },
+ {
+  "id": 197,
+  "stat": "item_skillondeath",
+  "name": "%d%% Chance to cast level %d %s when you Die"
+ },
+ {
+  "id": 198,
+  "stat": "item_skillonhit",
+  "name": "%d%% Chance to cast level %d %s on striking"
+ },
+ {
+  "id": 199,
+  "stat": "item_skillonlevelup",
+  "name": "%d%% Chance to cast level %d %s when you Level-Up"
+ },
+ {
+  "id": 201,
+  "stat": "item_skillongethit",
+  "name": "%d%% Chance to cast level %d %s when struck"
+ },
+ {
+  "id": 204,
+  "stat": "item_charged_skill",
+  "name": "(%d/%d Charges)"
+ },
+ {
+  "id": 205,
+  "stat": "item_splashonhit",
+  "name": "Melee attacks deal splash damage"
+ },
+ {
+  "id": 206,
+  "stat": "weapon_range_adder",
+  "name": "Melee Attack Range"
+ },
+ {
+  "id": 207,
+  "stat": "replenish_skill_charges",
+  "name": "Replenishes 1 Skill Charge every second Replenishes %d Skill Charge in %d seconds"
+ },
+ {
+  "id": 212,
+  "stat": "unused211",
+  "name": "Test"
+ },
+ {
+  "id": 213,
+  "stat": "unused212",
+  "name": "Test"
+ },
+ {
+  "id": 214,
+  "stat": "item_armor_perlevel",
+  "name": "Defense (Based on Character Level)"
+ },
+ {
+  "id": 215,
+  "stat": "item_armorpercent_perlevel",
+  "name": "Enhanced Defense (Based on Character Level)"
+ },
+ {
+  "id": 216,
+  "stat": "item_hp_perlevel",
+  "name": "to Life (Based on Character Level)"
+ },
+ {
+  "id": 217,
+  "stat": "item_mana_perlevel",
+  "name": "to Mana (Based on Character Level)"
+ },
+ {
+  "id": 218,
+  "stat": "item_maxdamage_perlevel",
+  "name": "to Maximum Damage (Based on Character Level)"
+ },
+ {
+  "id": 219,
+  "stat": "item_maxdamage_percent_perlevel",
+  "name": "Enhanced Maximum Damage (Based on Character Level)"
+ },
+ {
+  "id": 220,
+  "stat": "item_strength_perlevel",
+  "name": "to Strength (Based on Character Level)"
+ },
+ {
+  "id": 221,
+  "stat": "item_dexterity_perlevel",
+  "name": "to Dexterity (Based on Character Level)"
+ },
+ {
+  "id": 222,
+  "stat": "item_energy_perlevel",
+  "name": "to Energy (Based on Character Level)"
+ },
+ {
+  "id": 223,
+  "stat": "item_vitality_perlevel",
+  "name": "to Vitality (Based on Character Level)"
+ },
+ {
+  "id": 224,
+  "stat": "item_tohit_perlevel",
+  "name": "to Attack Rating (Based on Character Level)"
+ },
+ {
+  "id": 225,
+  "stat": "item_tohitpercent_perlevel",
+  "name": "bonus to Attack Rating (Based on Character Level)"
+ },
+ {
+  "id": 226,
+  "stat": "item_cold_damagemax_perlevel",
+  "name": "to Maximum Cold Damage (Based on Character Level)"
+ },
+ {
+  "id": 227,
+  "stat": "item_fire_damagemax_perlevel",
+  "name": "to Maximum Fire Damage (Based on Character Level)"
+ },
+ {
+  "id": 228,
+  "stat": "item_ltng_damagemax_perlevel",
+  "name": "to Maximum Lightning Damage (Based on Character Level)"
+ },
+ {
+  "id": 229,
+  "stat": "item_pois_damagemax_perlevel",
+  "name": "to Maximum Poison Damage (Based on Character Level)"
+ },
+ {
+  "id": 230,
+  "stat": "item_resist_cold_perlevel",
+  "name": "Cold Resist (Based on Character Level)"
+ },
+ {
+  "id": 231,
+  "stat": "item_resist_fire_perlevel",
+  "name": "Fire Resist (Based on Character Level)"
+ },
+ {
+  "id": 232,
+  "stat": "item_resist_ltng_perlevel",
+  "name": "Lightning Resist (Based on Character Level)"
+ },
+ {
+  "id": 233,
+  "stat": "item_resist_pois_perlevel",
+  "name": "Poison Resist (Based on Character Level)"
+ },
+ {
+  "id": 234,
+  "stat": "item_absorb_cold_perlevel",
+  "name": "Absorbs Cold Damage (Based on Character Level)"
+ },
+ {
+  "id": 235,
+  "stat": "item_absorb_fire_perlevel",
+  "name": "Absorbs Fire Damage (Based on Character Level)"
+ },
+ {
+  "id": 236,
+  "stat": "item_absorb_ltng_perlevel",
+  "name": "Absorbs Lightning Damage (Based on Character Level)"
+ },
+ {
+  "id": 238,
+  "stat": "item_thorns_perlevel",
+  "name": "Attacker Takes Damage of (Based on Character Level)"
+ },
+ {
+  "id": 239,
+  "stat": "item_find_gold_perlevel",
+  "name": "extra gold from monsters (Based on Character Level)"
+ },
+ {
+  "id": 240,
+  "stat": "item_find_magic_perlevel",
+  "name": "better chance of getting magic item (Based on Character Level)"
+ },
+ {
+  "id": 241,
+  "stat": "item_regenstamina_perlevel",
+  "name": "Heal Stamina Plus (Based on Character Level)"
+ },
+ {
+  "id": 242,
+  "stat": "item_stamina_perlevel",
+  "name": "Maximum Stamina (Based on Character Level)"
+ },
+ {
+  "id": 243,
+  "stat": "item_damage_demon_perlevel",
+  "name": "Damage to Demons (Based on Character Level)"
+ },
+ {
+  "id": 244,
+  "stat": "item_damage_undead_perlevel",
+  "name": "Damage to Undead (Based on Character Level)"
+ },
+ {
+  "id": 245,
+  "stat": "item_tohit_demon_perlevel",
+  "name": "to Attack Rating against Demons (Based on Character Level)"
+ },
+ {
+  "id": 246,
+  "stat": "item_tohit_undead_perlevel",
+  "name": "to Attack Rating against Undead (Based on Character Level)"
+ },
+ {
+  "id": 247,
+  "stat": "item_crushingblow_perlevel",
+  "name": "Chance of Crushing Blow (Based on Character Level)"
+ },
+ {
+  "id": 248,
+  "stat": "item_openwounds_perlevel",
+  "name": "Chance of Open Wounds (Based on Character Level)"
+ },
+ {
+  "id": 249,
+  "stat": "item_kick_damage_perlevel",
+  "name": "Kick Damage (Based on Character Level)"
+ },
+ {
+  "id": 250,
+  "stat": "item_deadlystrike_perlevel",
+  "name": "Deadly Strike (Based on Character Level)"
+ },
+ {
+  "id": 252,
+  "stat": "item_replenish_durability",
+  "name": "Repairs 1 Durability every second Repairs %d Durability in %d seconds"
+ },
+ {
+  "id": 253,
+  "stat": "item_replenish_quantity",
+  "name": "Replenishes quantity"
+ },
+ {
+  "id": 254,
+  "stat": "item_extra_stack",
+  "name": "Increased Stack Size"
+ },
+ {
+  "id": 260,
+  "stat": "item_skillonanydmgunused",
+  "name": "%d%% Chance to cast level %d %s on striking"
+ },
+ {
+  "id": 261,
+  "stat": "item_thrust_damage_percent",
+  "name": "Test"
+ },
+ {
+  "id": 268,
+  "stat": "item_reduceblock",
+  "name": "to Enemy Block Chance for 2 Seconds"
+ },
+ {
+  "id": 269,
+  "stat": "item_armorpercent_bytime",
+  "name": "Enhanced Defense"
+ },
+ {
+  "id": 270,
+  "stat": "item_hp_bytime",
+  "name": "to Life"
+ },
+ {
+  "id": 271,
+  "stat": "item_mana_bytime",
+  "name": "to Mana"
+ },
+ {
+  "id": 272,
+  "stat": "item_maxdamage_bytime",
+  "name": "to Maximum Damage"
+ },
+ {
+  "id": 273,
+  "stat": "item_maxdamage_percent_bytime",
+  "name": "Enhanced Maximum Damage"
+ },
+ {
+  "id": 274,
+  "stat": "item_strength_bytime",
+  "name": "to Strength"
+ },
+ {
+  "id": 275,
+  "stat": "item_dexterity_bytime",
+  "name": "to Dexterity"
+ },
+ {
+  "id": 276,
+  "stat": "item_energy_bytime",
+  "name": "to Energy"
+ },
+ {
+  "id": 277,
+  "stat": "item_vitality_bytime",
+  "name": "to Vitality"
+ },
+ {
+  "id": 278,
+  "stat": "item_tohit_bytime",
+  "name": "to Attack Rating"
+ },
+ {
+  "id": 279,
+  "stat": "item_tohitpercent_bytime",
+  "name": "bonus to Attack Rating"
+ },
+ {
+  "id": 280,
+  "stat": "item_cold_damagemax_bytime",
+  "name": "to Maximum Cold Damage"
+ },
+ {
+  "id": 281,
+  "stat": "item_fire_damagemax_bytime",
+  "name": "to Maximum Fire Damage"
+ },
+ {
+  "id": 282,
+  "stat": "item_ltng_damagemax_bytime",
+  "name": "to Maximum Lightning Damage"
+ },
+ {
+  "id": 283,
+  "stat": "item_pois_damagemax_bytime",
+  "name": "to Maximum Poison Damage"
+ },
+ {
+  "id": 284,
+  "stat": "item_resist_cold_bytime",
+  "name": "Cold Resist"
+ },
+ {
+  "id": 285,
+  "stat": "item_resist_fire_bytime",
+  "name": "Fire Resist"
+ },
+ {
+  "id": 286,
+  "stat": "item_resist_ltng_bytime",
+  "name": "Lightning Resist"
+ },
+ {
+  "id": 287,
+  "stat": "item_resist_pois_bytime",
+  "name": "Poison Resist"
+ },
+ {
+  "id": 288,
+  "stat": "item_absorb_cold_bytime",
+  "name": "Absorbs Cold Damage"
+ },
+ {
+  "id": 289,
+  "stat": "item_absorb_fire_bytime",
+  "name": "Absorbs Fire Damage"
+ },
+ {
+  "id": 290,
+  "stat": "item_absorb_ltng_bytime",
+  "name": "Absorbs Lightning Damage"
+ },
+ {
+  "id": 292,
+  "stat": "item_find_gold_bytime",
+  "name": "extra gold from monsters"
+ },
+ {
+  "id": 293,
+  "stat": "item_find_magic_bytime",
+  "name": "better chance of getting magic item"
+ },
+ {
+  "id": 294,
+  "stat": "item_regenstamina_bytime",
+  "name": "Heal Stamina Plus"
+ },
+ {
+  "id": 295,
+  "stat": "item_stamina_bytime",
+  "name": "Maximum Stamina"
+ },
+ {
+  "id": 296,
+  "stat": "item_damage_demon_bytime",
+  "name": "Damage to Demons"
+ },
+ {
+  "id": 297,
+  "stat": "item_damage_undead_bytime",
+  "name": "Damage to Undead"
+ },
+ {
+  "id": 298,
+  "stat": "item_tohit_demon_bytime",
+  "name": "to Attack Rating against Demons"
+ },
+ {
+  "id": 299,
+  "stat": "item_tohit_undead_bytime",
+  "name": "to Attack Rating against Undead"
+ },
+ {
+  "id": 300,
+  "stat": "item_crushingblow_bytime",
+  "name": "Chance of Crushing Blow"
+ },
+ {
+  "id": 301,
+  "stat": "item_openwounds_bytime",
+  "name": "Chance of Open Wounds"
+ },
+ {
+  "id": 302,
+  "stat": "item_kick_damage_bytime",
+  "name": "Kick Damage"
+ },
+ {
+  "id": 303,
+  "stat": "item_deadlystrike_bytime",
+  "name": "Deadly Strike"
+ },
+ {
+  "id": 305,
+  "stat": "item_pierce_cold",
+  "name": "to Enemy Cold Resistance"
+ },
+ {
+  "id": 306,
+  "stat": "item_pierce_fire",
+  "name": "to Enemy Fire Resistance"
+ },
+ {
+  "id": 307,
+  "stat": "item_pierce_ltng",
+  "name": "to Enemy Lightning Resistance"
+ },
+ {
+  "id": 308,
+  "stat": "item_pierce_pois",
+  "name": "to Enemy Poison Resistance"
+ },
+ {
+  "id": 329,
+  "stat": "passive_fire_mastery",
+  "name": "Increased Fire Damage"
+ },
+ {
+  "id": 330,
+  "stat": "passive_ltng_mastery",
+  "name": "Increased Lightning Damage"
+ },
+ {
+  "id": 331,
+  "stat": "passive_cold_mastery",
+  "name": "Increased Cold Damage"
+ },
+ {
+  "id": 332,
+  "stat": "passive_pois_mastery",
+  "name": "Increased Poison Damage"
+ },
+ {
+  "id": 333,
+  "stat": "passive_fire_pierce",
+  "name": "to Enemy Fire Resistance"
+ },
+ {
+  "id": 334,
+  "stat": "passive_ltng_pierce",
+  "name": "to Enemy Lightning Resistance"
+ },
+ {
+  "id": 335,
+  "stat": "passive_cold_pierce",
+  "name": "to Enemy Cold Resistance"
+ },
+ {
+  "id": 336,
+  "stat": "passive_pois_pierce",
+  "name": "to Enemy Poison Resistance"
+ },
+ {
+  "id": 339,
+  "stat": "passive_avoid",
+  "name": "chance to Avoid"
+ },
+ {
+  "id": 340,
+  "stat": "passive_evade",
+  "name": "chance to Evade"
+ },
+ {
+  "id": 357,
+  "stat": "passive_mag_mastery",
+  "name": "Increased Magic Skill Damage"
+ },
+ {
+  "id": 358,
+  "stat": "passive_mag_pierce",
+  "name": "to Enemy Magic Resistance"
+ },
+ {
+  "id": 360,
+  "stat": "corrupted",
+  "name": "Ã¿c1Corrupted"
+ },
+ {
+  "id": 362,
+  "stat": "item_healonmeleehit",
+  "name": "Life Gained on Melee Hit"
+ },
+ {
+  "id": 363,
+  "stat": "range_skillongethit",
+  "name": "%d%% Chance to cast level %d %s when struck"
+ },
+ {
+  "id": 364,
+  "stat": "reducmaxmana_percent",
+  "name": "to Maximum Mana"
+ },
+ {
+  "id": 366,
+  "stat": "maxsummongolem",
+  "name": "Can Summon One Additional Fire Golem"
+ },
+ {
+  "id": 367,
+  "stat": "item_manaonmeleehit",
+  "name": "Mana Gained on Melee Hit"
+ },
+ {
+  "id": 368,
+  "stat": "lightsurgephys",
+  "name": "Lightning Surge deals extra damage as Physical"
+ },
+ {
+  "id": 369,
+  "stat": "reducmaxlife_percent",
+  "name": "to Maximum Life"
+ },
+ {
+  "id": 370,
+  "stat": "maxsummongrizzly",
+  "name": "Can Summon One Additional Grizzly Bear"
+ },
+ {
+  "id": 371,
+  "stat": "extrabonespear",
+  "name": "Bone Spear Fires Additional Projectiles"
+ },
+ {
+  "id": 372,
+  "stat": "item_selfknockback",
+  "name": "Knockback"
+ },
+ {
+  "id": 373,
+  "stat": "rangeattackertakesdamage",
+  "name": "Attacker Takes Damage of"
+ },
+ {
+  "id": 374,
+  "stat": "item_skillondoactive",
+  "name": "%d%% Chance to cast level %d %s on striking"
+ },
+ {
+  "id": 375,
+  "stat": "frenzy_isrunning",
+  "name": "added chance to release Whirling Axes"
+ },
+ {
+  "id": 376,
+  "stat": "special_skillon_all_kill",
+  "name": "%d%% Chance to cast level %d %s on Kill"
+ },
+ {
+  "id": 377,
+  "stat": "item_manaonrangedhit",
+  "name": "Mana Gained on Ranged Hit"
+ },
+ {
+  "id": 378,
+  "stat": "item_healonrangedhit",
+  "name": "Life Gained on Ranged Hit"
+ },
+ {
+  "id": 380,
+  "stat": "reduccd_percent",
+  "name": "Reduced Skill Cooldown"
+ },
+ {
+  "id": 382,
+  "stat": "percentliferegen",
+  "name": "of Life Regenerated per second"
+ },
+ {
+  "id": 383,
+  "stat": "item_mindamage_perlevel",
+  "name": "to Minimum Damage (Based on Character Level)"
+ },
+ {
+  "id": 384,
+  "stat": "allskills_perlevel",
+  "name": "to All Skills (Based on Character Level)"
+ },
+ {
+  "id": 385,
+  "stat": "item_attackertakesfiredamage",
+  "name": "Attacker Takes Fire Damage of"
+ },
+ {
+  "id": 386,
+  "stat": "item_attackertakescolddamage",
+  "name": "Attacker Takes Cold Damage of"
+ },
+ {
+  "id": 387,
+  "stat": "spiritspecialstat",
+  "name": "Level %d Fanaticism Aura When Equipped"
+ },
+ {
+  "id": 388,
+  "stat": "summonskills",
+  "name": "to Summon Skills"
+ },
+ {
+  "id": 390,
+  "stat": "grandfatherDMGdummy",
+  "name": "2%% of Life Regenerated per second"
+ },
+ {
+  "id": 391,
+  "stat": "firechargedmg",
+  "name": "Fire Damage per Fists of Ember Charge"
+ },
+ {
+  "id": 392,
+  "stat": "item_fastercasting_perlevel",
+  "name": "Faster Cast Rate (Based on Character Level)"
+ },
+ {
+  "id": 393,
+  "stat": "item_replenish_quhidden",
+  "name": "Replenishes quantity"
+ },
+ {
+  "id": 394,
+  "stat": "bleedmulti",
+  "name": "Enhanced Wounds Bleed Damage"
+ },
+ {
+  "id": 395,
+  "stat": "item_absorbpois",
+  "name": "Poison Absorb"
+ },
+ {
+  "id": 396,
+  "stat": "item_absorbpois_percent",
+  "name": "Poison Absorb"
+ },
+ {
+  "id": 397,
+  "stat": "item_absorbphys",
+  "name": "Damage Absorb"
+ },
+ {
+  "id": 398,
+  "stat": "item_absorbphys_percent",
+  "name": "Damage Absorb"
+ },
+ {
+  "id": 399,
+  "stat": "passive_phys_mastery",
+  "name": "Increased Physical Damage"
+ },
+ {
+  "id": 400,
+  "stat": "passive_phys_pierce",
+  "name": "to Enemy Physical Resistance"
+ },
+ {
+  "id": 401,
+  "stat": "item_skillonblock",
+  "name": "%d%% Chance to cast level %d %s on Blocking"
+ },
+ {
+  "id": 402,
+  "stat": "item_skillonmanaloss",
+  "name": "%d%% Chance to cast level %d %s when Mana Burned"
+ },
+ {
+  "id": 402,
+  "stat": "item_skillonevade",
+  "name": "%d%% Chance to cast level %d %s on Evade/Avoid/Dodge"
+ },
+ {
+  "id": 403,
+  "stat": "item_skilloncrit",
+  "name": "%d%% Chance to cast level %d %s on Critical Strike"
+ },
+ {
+  "id": 404,
+  "stat": "item_skillonknockback",
+  "name": "%d%% Chance to cast level %d %s on Knockback"
+ },
+ {
+  "id": 405,
+  "stat": "item_skillonlosedurability",
+  "name": "%d%% Chance to cast level %d %s on Durability Loss"
+ },
+ {
+  "id": 406,
+  "stat": "item_skillonknockedback",
+  "name": "%d%% Chance to cast level %d %s when Knocked Back"
+ },
+ {
+  "id": 407,
+  "stat": "item_skillonminiondeath",
+  "name": "%d%% Chance to cast level %d %s when a Summon Dies"
+ },
+ {
+  "id": 408,
+  "stat": "bleeddamage",
+  "name": "Wounds Bleed Damage Per Second"
+ },
+ {
+  "id": 409,
+  "stat": "metamorph_active",
+  "name": "Grizzly/Werebear cast Cleave on Striking (Level Based on Active Maul Charges)"
+ },
+ {
+  "id": 412,
+  "stat": "ltngchargedmg",
+  "name": "Lightning Damage per Fists of Thunder Charge"
+ },
+ {
+  "id": 413,
+  "stat": "coldchargedmg",
+  "name": "Cold Damage per Fists of Ice Charge"
+ },
+ {
+  "id": 414,
+  "stat": "stormspikedummy",
+  "name": "+1 to maximum Lightning Damage per Dexterity\n+1%% increased Attack Speed per 4 Dexterity"
+ },
+ {
+  "id": 415,
+  "stat": "stormspikedummy2",
+  "name": "+1% increased Attack Speed per 4 Dexterity"
+ },
+ {
+  "id": 417,
+  "stat": "frenzymagicdmg",
+  "name": "+30 Magic Damage Per Frenzy Charge"
+ },
+ {
+  "id": 418,
+  "stat": "bleeddamage_perlvl",
+  "name": "Wounds Bleed Damage Per Second (Based on Character Level)"
+ },
+ {
+  "id": 419,
+  "stat": "item_skillondmgtaken",
+  "name": "%d%% Chance to cast level %d %s when damaged"
+ },
+ {
+  "id": 420,
+  "stat": "item_skillondeadlys",
+  "name": "%d%% Chance to cast level %d %s on Deadly Strike"
+ },
+ {
+  "id": 421,
+  "stat": "maxsummonvalk",
+  "name": "Can Summon One Additional Valkyrie"
+ },
+ {
+  "id": 422,
+  "stat": "maxsummondecoy",
+  "name": "Can Summon One Additional Decoy"
+ },
+ {
+  "id": 423,
+  "stat": "charmdummy",
+  "name": "( Ã¿c1Move to Charm Inventory to Activate Ã¿c3)"
+ },
+ {
+  "id": 424,
+  "stat": "melee_skillongethit",
+  "name": "%d%% Chance to cast level %d %s when struck"
+ },
+ {
+  "id": 425,
+  "stat": "meleeonly_selfknockback",
+  "name": "Knockback"
+ },
+ {
+  "id": 426,
+  "stat": "xtracoldarrow",
+  "name": "Cold Arrow Fires Additional Projectiles"
+ },
+ {
+  "id": 427,
+  "stat": "xtraicearrow",
+  "name": "Ice Arrow Fires Additional Arrows"
+ },
+ {
+  "id": 428,
+  "stat": "xtrafirearrow",
+  "name": "Fire Arrow Fires Additional Arrows"
+ },
+ {
+  "id": 429,
+  "stat": "xtramagicarrow",
+  "name": "Magic Arrow Fires Additional Arrows"
+ },
+ {
+  "id": 430,
+  "stat": "impalerproc",
+  "name": "Jab & Fend Attacks Cast Molten Strike"
+ },
+ {
+  "id": 431,
+  "stat": "telekinesiswave",
+  "name": "Releases One Additional Telekinesis Burst"
+ },
+ {
+  "id": 433,
+  "stat": "reanimate_meleehit",
+  "name": "Reanimate as:"
+ },
+ {
+  "id": 434,
+  "stat": "bonehewdummy",
+  "name": "+20% increased Energy"
+ },
+ {
+  "id": 436,
+  "stat": "fireskilldummy",
+  "name": "to Fire Skills"
+ },
+ {
+  "id": 437,
+  "stat": "coldskilldummy",
+  "name": "to Cold Skills"
+ },
+ {
+  "id": 438,
+  "stat": "ltngskilldummy",
+  "name": "to Lightning Skills"
+ },
+ {
+  "id": 439,
+  "stat": "poisskilldummy",
+  "name": "to Poison Skills"
+ },
+ {
+  "id": 440,
+  "stat": "magskilldummy",
+  "name": "to Magic Skills"
+ },
+ {
+  "id": 442,
+  "stat": "item_skillpiercetgt",
+  "name": "%d%% Chance to cast level %d %s on Piercing Hit"
+ },
+ {
+  "id": 442,
+  "stat": "item_skillstateon",
+  "name": "%d%% Chance to cast level %d %s on %d"
+ },
+ {
+  "id": 443,
+  "stat": "item_skillstateoff",
+  "name": "%d%% Chance to cast level %d %s on %d"
+ },
+ {
+  "id": 446,
+  "stat": "minion_all_dmg",
+  "name": "Summons deal increased Damage"
+ },
+ {
+  "id": 447,
+  "stat": "fake_allskills",
+  "name": "to All Skills"
+ },
+ {
+  "id": 448,
+  "stat": "bleedduration",
+  "name": "Wounds Bleed Duration"
+ },
+ {
+  "id": 449,
+  "stat": "bootskickdmg",
+  "name": "Seconds to Armageddon Duration"
+ },
+ {
+  "id": 450,
+  "stat": "enchanted",
+  "name": "Ã¿c:Enchanted"
+ },
+ {
+  "id": 451,
+  "stat": "corpseexplodepercent",
+  "name": "Corpse Explosion deals of Maximum Corpse Life"
+ },
+ {
+  "id": 452,
+  "stat": "frenzydurationinc",
+  "name": "Second(s) to Frenzy Duration"
+ },
+ {
+  "id": 457,
+  "stat": "skelepuncture",
+  "name": "Raised Skeletons have Chance of Open Wounds"
+ },
+ {
+  "id": 458,
+  "stat": "extraholybolt",
+  "name": "Holy Bolt Fires Additional Projectiles"
+ },
+ {
+  "id": 459,
+  "stat": "frenzymagiconvert",
+  "name": "Frenzy Damage Converted to Magic"
+ },
+ {
+  "id": 460,
+  "stat": "item_stateapplytgt",
+  "name": "%d%% Chance to cast level %d %s on %d"
+ },
+ {
+  "id": 461,
+  "stat": "whirlwindslow",
+  "name": "Slows Targets by 15% During Whirlwind"
+ },
+ {
+  "id": 462,
+  "stat": "glacialspikeaoe",
+  "name": "+50% to Glacial Spike Radius"
+ },
+ {
+  "id": 463,
+  "stat": "freezearrowaoe",
+  "name": "+40% to Freezing Arrow Radius"
+ },
+ {
+  "id": 464,
+  "stat": "maxsummondwolf",
+  "name": "Can Summon One Additional Dire Wolf"
+ },
+ {
+  "id": 465,
+  "stat": "concentrateavoid",
+  "name": "Concentrate gains +10% Avoid Projectiles"
+ },
+ {
+  "id": 466,
+  "stat": "xtralightningbolt",
+  "name": "Lightning Bolt Fires Additional Projectiles"
+ },
+ {
+  "id": 467,
+  "stat": "reduccd_dstrike",
+  "name": "Reduced Dashing Strike Cooldown"
+ },
+ {
+  "id": 468,
+  "stat": "minion_ele_dmg",
+  "name": ""
+ },
+ {
+  "id": 469,
+  "stat": "phaserundur",
+  "name": "Seconds to Phase Run Duration"
+ },
+ {
+  "id": 470,
+  "stat": "fireblastaoe",
+  "name": "+100% to Fire Blast Radius"
+ },
+ {
+  "id": 472,
+  "stat": "shadow_killer",
+  "name": "Tiger Strike also generates a Blades of Ice Charge"
+ },
+ {
+  "id": 473,
+  "stat": "holyfireenchant",
+  "name": "+50% Increased Holy Fire Area Damage Rate"
+ },
+ {
+  "id": 474,
+  "stat": "armageddondur",
+  "name": "Seconds to Armageddon Duration"
+ },
+ {
+  "id": 477,
+  "stat": "MAchargesdur",
+  "name": "Second(s) Duration to All Martial Arts charges"
+ },
+ {
+  "id": 479,
+  "stat": "item_resetcooldowns",
+  "name": "%d%% Chance to Reset All Cooldowns on Kill"
+ },
+ {
+  "id": 480,
+  "stat": "attrating_gemrune",
+  "name": "+150 Attack Rating per Rune/Gem in Shield"
+ },
+ {
+  "id": 481,
+  "stat": "lsentryspeed",
+  "name": "increased Charged Bolt Sentry projectile speed"
+ },
+ {
+  "id": 482,
+  "stat": "rabiespsnres",
+  "name": "to Enemy Poison Resist affected by Rabies"
+ },
+ {
+  "id": 483,
+  "stat": "maximumhydra",
+  "name": "Can Summon One Additional Hydra"
+ },
+ {
+  "id": 484,
+  "stat": "explodingarrowradius",
+  "name": "+40% to Exploding Arrow Radius"
+ },
+ {
+  "id": 485,
+  "stat": "minion_phys_dmg",
+  "name": ""
+ },
+ {
+  "id": 486,
+  "stat": "minion_atk_spd",
+  "name": "Test"
+ },
+ {
+  "id": 487,
+  "stat": "minion_move_spd",
+  "name": "Summons have Faster Run/Walk"
+ },
+ {
+  "id": 488,
+  "stat": "minion_armor_perc",
+  "name": "Summons have Enhanced Defense"
+ },
+ {
+  "id": 495,
+  "stat": "elementalskilldummy",
+  "name": "to Elemental & Poison Skills"
+ },
+ {
+  "id": 496,
+  "stat": "runemasterdmgper",
+  "name": "Cold Damage per socketed Rune/Gem"
+ },
+ {
+  "id": 497,
+  "stat": "cboltsentryspeed",
+  "name": "increased Charged Bolt Sentry projectile speed"
+ },
+ {
+  "id": 498,
+  "stat": "sanctuaryenchant",
+  "name": "+50% Increased Sanctuary Area Damage Rate"
+ },
+ {
+  "id": 499,
+  "stat": "skelemagienchant",
+  "name": "increased Skeleton Mage projectile speed"
+ },
+ {
+  "id": 500,
+  "stat": "magicarrowconvenchant",
+  "name": "Magic Arrow Damage Converted to Magic"
+ },
+ {
+  "id": 501,
+  "stat": "cdr_onhit",
+  "name": "Gain 50% Reduced Skill Cooldown for 4 seconds on striking"
+ },
+ {
+  "id": 502,
+  "stat": "concentrationmapmod",
+  "name": "Monsters have Level %d Concentration"
+ },
+ {
+  "id": 503,
+  "stat": "convictionmapmod",
+  "name": "Monsters have Level %d Conviction"
+ },
+ {
+  "id": 504,
+  "stat": "meleeonly_skillonhit",
+  "name": "%d%% Chance to cast level %d %s on striking"
+ },
+ {
+  "id": 505,
+  "stat": "dreamspecialstat",
+  "name": "Level 13 Holy Shock Aura When Equipped"
+ },
+ {
+  "id": 506,
+  "stat": "dragonspecialstat",
+  "name": "Level 14 Holy Fire Aura When Equipped"
+ },
+ {
+  "id": 507,
+  "stat": "hojspecialstat",
+  "name": "Level 16 Holy Fire Aura When Equipped"
+ }
+]
