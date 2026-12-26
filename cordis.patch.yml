@@ -1,0 +1,4 @@
+# Insert the PoD Filter Assistant skill bundle row above the stock composition.
+- insert:
+    - id: pod-filter-assistant
+      name: '@local/dsh-pod-filter-assistant'

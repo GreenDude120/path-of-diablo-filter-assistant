@@ -1,0 +1,10 @@
+{
+  "name": "path-of-diablo-filter-assistant",
+  "displayName": "Path of Diablo Filter Assistant",
+  "version": "0.1.1",
+  "description": "Create, edit, review, and troubleshoot Path of Diablo loot filters (.filter) from plain-language requests.",
+  "author": {
+    "name": "Greendude HC"
+  },
+  "keywords": ["Path of Diablo", "loot filter", "filter", "Diablo II"]
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Path of Diablo Filter Assistant",
+    "description": "Create, edit, review, and troubleshoot Path of Diablo loot filters (.filter) from plain-language requests. Translates player preferences into filter syntax, preserves existing rules, checks ordering and references, and prepares downloadable filter files."
+  }
+}

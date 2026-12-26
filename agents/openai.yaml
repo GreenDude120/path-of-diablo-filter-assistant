@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "Path of Diablo Filter Assistant"
+  short_description: "Create and edit PoD loot filters"
+  default_prompt: "Help me create or modify a Path of Diablo loot filter."
+policy:
+  allow_implicit_invocation: true

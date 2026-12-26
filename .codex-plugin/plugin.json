@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Greendude HC"
+  },
+  "description": "Create, edit, and validate Path of Diablo loot filters using plain-language requests.",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Help me create or modify a Path of Diablo loot filter. Ask for my existing .filter file if I want changes to an existing filter.",
+    "developerName": "Greendude HC",
+    "displayName": "Path of Diablo Filter Assistant",
+    "longDescription": "Create, modify, review, and troubleshoot Path of Diablo loot filters (.filter). Translate player preferences into filter syntax, preserve existing rules, check ordering and references, and prepare downloadable filter files.",
+    "shortDescription": "PoD loot-filter writing"
+  },
+  "keywords": [
+    "Path of Diablo",
+    "loot filter",
+    "filter",
+    "Diablo II"
+  ],
+  "name": "path-of-diablo-filter-assistant",
+  "skills": "./skills",
+  "version": "0.1.1"
+}

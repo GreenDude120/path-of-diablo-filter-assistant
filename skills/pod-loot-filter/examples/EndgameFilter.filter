@@ -1,0 +1,336 @@
+//-------------------------------------------------------- EndgameFilter 1.1
+// Endgame only: no character-level or filter-level rules.
+// The first matching line without a CONTINUE wins, so specific rules sit above general ones.
+// Item tiers come from gear worn by 1,075 fully geared characters (and their mercenaries) in the
+// PoD Build Explorer season 13 softcore ladder snapshot. Top = 100+ wearers or very rare, Good = 10+.
+// Only mid and high runes make a sound or post a notification. Everything else is visual.
+Attribute[Name]: EndgameFilter
+Attribute[Version]: 1.1
+Attribute[Date]: 2026-12-24
+Option[IgnoreMissingSounds]: True
+
+//-------------------------------------------------------- ITEM STYLES
+ItemStyle[HIGHRUNE]: NotificationColor = ITEM, NotificationPriority = HIGH, NotificationSoundPriority = HIGH, NotificationSound = 4698, BorderColor = 1, BorderSize = 10, BackgroundColor = 98, MapIcon = 2
+ItemStyle[MIDRUNE]: NotificationColor = ITEM, NotificationPriority = HIGH, NotificationSoundPriority = HIGH, NotificationSound = 2678, BorderColor = 1, BorderSize = 3, BackgroundColor = 104, MapIcon = 2
+ItemStyle[TOPUNI]: BorderColor = 1, BorderSize = 10, BackgroundColor = 12, MapIcon = 2
+ItemStyle[GOODUNI]: BorderColor = 1, BorderSize = 3, BackgroundColor = 14, MapIcon = 2
+ItemStyle[TOPSET]: BorderColor = 1, BorderSize = 10, BackgroundColor = 125, MapIcon = 22
+ItemStyle[GOODSET]: BorderColor = 1, BorderSize = 3, BackgroundColor = 125, MapIcon = 22
+ItemStyle[BASE]: BorderColor = 1, BorderSize = 3, BackgroundColor = 40, MapIcon = 24
+ItemStyle[KEEPER]: BorderColor = 1, BorderSize = 3, BackgroundColor = 75, MapIcon = 21
+ItemStyle[CRAFTBASE]: BorderColor = 1, BorderSize = 1, MapIcon = 63, MapIconColor = 75
+ItemStyle[RELIC]: BorderColor = 1, BorderSize = 3, BackgroundColor = 10, MapIcon = 24
+ItemStyle[CURRENCY]: BorderColor = 1, BorderSize = 3, BackgroundColor = 75, MapIcon = 2
+ItemStyle[GEM]: BorderColor = 1, BorderSize = 3, BackgroundColor = 32
+
+//-------------------------------------------------------- TEXT MACROS
+TextMacro[ILVL]: %ORANGE%[L%ILVL%]
+TextMacro[SOCK]: %PURPLE%[%SOCKETS%]
+TextMacro[BASENAME]: %NL%%LIGHT_GRAY%%BASENAME%
+
+//-------------------------------------------------------- CRAFTING NOTES (each recipe also needs any jewel; gems are perfect)
+ItemDescription[CRAFT_WEAPON]: %BLUE%HIT POWER: %WHITE%Tir + P Sapphire%NL%%RED%BLOOD: %WHITE%Ort + P Ruby%NL%%PURPLE%CASTER: %WHITE%Tir + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Sol + P Emerald
+ItemDescription[CRAFT_GLOVES]: %BLUE%HIT POWER: %WHITE%Ort + P Sapphire%NL%%RED%BLOOD: %WHITE%Nef + P Ruby%NL%%PURPLE%CASTER: %WHITE%Ort + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Ral + P Emerald
+ItemDescription[CRAFT_BOOTS]: %BLUE%HIT POWER: %WHITE%Ral + P Sapphire%NL%%RED%BLOOD: %WHITE%Eth + P Ruby%NL%%PURPLE%CASTER: %WHITE%Thul + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Ort + P Emerald
+ItemDescription[CRAFT_BELT]: %BLUE%HIT POWER: %WHITE%Tal + P Sapphire%NL%%RED%BLOOD: %WHITE%Tal + P Ruby%NL%%PURPLE%CASTER: %WHITE%Ith + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Tal + P Emerald
+ItemDescription[CRAFT_QUIVER]: %BLUE%HIT POWER: %WHITE%El + P Sapphire%NL%%RED%BLOOD: %WHITE%Eld + P Ruby%NL%%PURPLE%CASTER: %WHITE%Eld + P Amethyst%NL%%GREEN%SAFETY: %WHITE%El + P Emerald
+ItemDescription[CRAFT_RING]: %BLUE%HIT POWER: %WHITE%Amn + P Sapphire%NL%%RED%BLOOD: %WHITE%Sol + P Ruby%NL%%PURPLE%CASTER: %WHITE%Amn + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Amn + P Emerald
+ItemDescription[CRAFT_AMULET]: %BLUE%HIT POWER: %WHITE%Thul + P Sapphire%NL%%RED%BLOOD: %WHITE%Amn + P Ruby%NL%%PURPLE%CASTER: %WHITE%Ral + P Amethyst%NL%%GREEN%SAFETY: %WHITE%Thul + P Emerald
+
+//-------------------------------------------------------- GOLD
+ItemDisplay[GOLD<2500]:
+ItemDisplay[GOLD>2499]: %NAME%
+
+//-------------------------------------------------------- RUNES: low (El-Ko) quiet, mid (Lem-Gul) and high (Vex-Zod) with sound + notification
+ItemDisplay[RUNE RUNETIER>25]: %NL%   %RED%O%GOLD%O %ORANGE%%NAME% %GOLD%O%RED%O   %NL%%NL% <<HIGHRUNE>>
+ItemDisplay[RUNE RUNETIER>19]: %NL% %ORANGE%%NAME% %NL%%NL% <<MIDRUNE>>
+ItemDisplay[RUNE]: %ORANGE%%NAME%
+
+//-------------------------------------------------------- ORBS, KEYS, ESSENCES, ORGANS
+ItemDisplay[cx5]: %CORAL%Orb of Corruption <<CURRENCY>>
+ItemDisplay[cx9]: %CORAL%Orb of Alteration <<CURRENCY>>
+ItemDisplay[(cx6 OR cx7 OR cx8 OR maz OR pk1 OR pk2 OR pk3 OR tes OR ceh OR bet OR fed OR dhn OR bey OR mbr OR toa OR std OR cm4)]: %CORAL%%NAME% <<CURRENCY>>
+
+//-------------------------------------------------------- RELICS (MAPS)
+ItemDisplay[MAP CORRUPTED MAPTIER=3]: %RED%Tier III %PURPLE%Corrupted%NL%%RED%%NAME% <<RELIC>>
+ItemDisplay[MAP MAPTIER=3]: %RED%Tier III%NL%%NAME% <<RELIC>>
+ItemDisplay[MAP CORRUPTED MAPTIER=2]: %YELLOW%Tier II %PURPLE%Corrupted%NL%%YELLOW%%NAME% <<RELIC>>
+ItemDisplay[MAP MAPTIER=2]: %YELLOW%Tier II%NL%%NAME% <<RELIC>>
+ItemDisplay[MAP CORRUPTED MAPTIER=1]: %WHITE%Tier I %PURPLE%Corrupted%NL%%WHITE%%NAME% <<RELIC>>
+ItemDisplay[MAP MAPTIER=1]: %WHITE%Tier I%NL%%NAME% <<RELIC>>
+ItemDisplay[MAP]: %NAME% <<RELIC>>
+
+//-------------------------------------------------------- GEMS: perfect and flawless only
+ItemDisplay[gpv]: %WHITE%Perfect %PURPLE%Amethyst <:GEM: BackgroundColor = 75>
+ItemDisplay[gzv]: %WHITE%Flawless %PURPLE%Amethyst
+ItemDisplay[gpg]: %WHITE%Perfect %GREEN%Emerald <:GEM: BackgroundColor = 121>
+ItemDisplay[glg]: %WHITE%Flawless %GREEN%Emerald
+ItemDisplay[gpr]: %WHITE%Perfect %RED%Ruby <:GEM: BackgroundColor = 98>
+ItemDisplay[glr]: %WHITE%Flawless %RED%Ruby
+ItemDisplay[gpb]: %WHITE%Perfect %BLUE%Sapphire <:GEM: BackgroundColor = RGB(0/0/255)>
+ItemDisplay[glb]: %WHITE%Flawless %BLUE%Sapphire
+ItemDisplay[gpy]: %WHITE%Perfect %YELLOW%Topaz <:GEM: BackgroundColor = 111>
+ItemDisplay[gly]: %WHITE%Flawless %YELLOW%Topaz
+ItemDisplay[gpw]: %WHITE%Perfect %WHITE%Diamond <:GEM: BackgroundColor = 32>
+ItemDisplay[glw]: %WHITE%Flawless %WHITE%Diamond
+ItemDisplay[skz]: %WHITE%Perfect %GOLD%Skull <:GEM: BackgroundColor = 28>
+ItemDisplay[skl]: %WHITE%Flawless %GOLD%Skull
+ItemDisplay[GEM]:
+
+//-------------------------------------------------------- QUEST ITEMS: never hidden
+ItemDisplay[QUEST]: %NAME%
+ItemDisplay[(hdm OR bks OR bkd OR leg OR ass OR tr1 OR box OR hst OR msf OR vip OR j34 OR g33 OR qbr OR qey OR qf1 OR qhr OR qf2 OR bbb OR mss OR xyz OR g34 OR hfh OR ice OR tr2)]: %NAME%
+
+//-------------------------------------------------------- CONSUMABLES
+ItemDisplay[rvl]: %PURPLE%Full Rejuv
+ItemDisplay[rvs]: %PURPLE%Rejuv
+ItemDisplay[hp5]: %RED%+%WHITE%HP
+ItemDisplay[mp5]: %BLUE%+%WHITE%MP
+ItemDisplay[tsc TPSCROLLS<5]: %BLUE%TP
+ItemDisplay[(hp1 OR hp2 OR hp3 OR hp4 OR mp1 OR mp2 OR mp3 OR mp4 OR yps OR vps OR wms OR gpm OR opm OR opl OR ops OR gps OR gpl OR tsc OR isc OR key)]:
+
+//-------------------------------------------------------- RUNEWORDS AND SYNTHESIZED
+ItemDisplay[RW]: %NAME%
+ItemDisplay[SYNTH]: %GOLD%%NAME% %!SOCK!% <<TOPUNI>>
+
+//-------------------------------------------------------- UNIQUES
+ItemDisplay[UNI ID]: %NAME%
+ItemDisplay[UNI (cm1 OR cm2 OR cm3)]: %NL% %GOLD%%NAME% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI (rin OR amu OR jew)]: %GOLD%Unique %NAME% <<TOPUNI>>
+ItemDisplay[UNI (aqv OR cqv OR aq2 OR cq2)]: %GOLD%%NAME% <<GOODUNI>>
+// Ethereal versions that mercenaries wear, plus replenishing javelins
+ItemDisplay[UNI ETH ulm]: %LIGHT_GRAY%ETH %GOLD%Steel Shade%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH usk]: %LIGHT_GRAY%ETH %GOLD%Andariel's Visage%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH xh9]: %LIGHT_GRAY%ETH %GOLD%Vampire Gaze%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH xrn]: %LIGHT_GRAY%ETH %GOLD%Crown of Thieves%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH urn]: %LIGHT_GRAY%ETH %GOLD%Crown of Ages%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH xhn]: %LIGHT_GRAY%ETH %GOLD%Shaftstop%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH xrs]: %LIGHT_GRAY%ETH %GOLD%Duriel's Shell%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH utu]: %LIGHT_GRAY%ETH %GOLD%The Gladiator's Bane%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH xlt]: %LIGHT_GRAY%ETH %GOLD%Guardian Angel%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH 7s8]: %LIGHT_GRAY%ETH %GOLD%The Reaper's Toll%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH 7pa]: %LIGHT_GRAY%ETH %GOLD%Tomb Reaver%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH ama]: %LIGHT_GRAY%ETH %GOLD%Titan's Revenge%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ETH (EXC OR ELT)]: %LIGHT_GRAY%ETH %GOLD%%NAME%
+ItemDisplay[UNI ETH]:
+// Top tier, most worn first
+ItemDisplay[UNI ulc]: %NL% %GOLD%Arachnid Mesh%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI uap]: %NL% %GOLD%Harlequin Crest%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI tgl]: %NL% %GOLD%Magefist%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI ulm]: %NL% %GOLD%Steel Shade%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xtb]: %NL% %GOLD%War Traveler%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI usk]: %NL% %GOLD%Andariel's Visage%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xmb]: %NL% %GOLD%Silkweave%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xh9]: %NL% %GOLD%Vampire Gaze%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xea]: %NL% %GOLD%Skin of the Vipermagi%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xhn]: %NL% %GOLD%Shaftstop%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI uow]: %NL% %GOLD%Medusa's Gaze%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI umc]: %NL% %GOLD%Verdungo's Hearty Cord%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI uit]: %NL% %GOLD%Stormshield%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI xhb]: %NL% %GOLD%Gore Rider%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI nea]: %NL% %GOLD%Homunculus%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI zlb]: %NL% %GOLD%String of Ears%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI uvg]: %NL% %GOLD%Dracul's Grasp%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI ci3]: %NL% %GOLD%Griffon's Eye%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI urn]: %NL% %GOLD%Crown of Ages%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI 7gw]: %NL% %GOLD%Death's Web%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI uar]: %NL% %GOLD%Tyrael's Might or Templar's Might%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI obf]: %NL% %GOLD%Death's Fathom%!BASENAME!% %NL%%NL% <<TOPUNI>>
+ItemDisplay[UNI 6lw]: %NL% %GOLD%Windforce%!BASENAME!% %NL%%NL% <<TOPUNI>>
+// Good tier, most worn first
+ItemDisplay[UNI baa]: %GOLD%Arreat's Face%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI zvb]: %GOLD%Razortail%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7s8]: %GOLD%The Reaper's Toll%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI zhb]: %GOLD%Thundergod's Vigor%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI utu]: %GOLD%The Gladiator's Bane%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xsh]: %GOLD%Lidless Wall%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI mgl]: %GOLD%Chance Guards%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xrs]: %GOLD%Duriel's Shell%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uvb]: %GOLD%Sandstorm Trek%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uld]: %GOLD%Leviathan%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI dra]: %GOLD%Jalal's Mane%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 8bs]: %GOLD%Warpspear%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xlt]: %GOLD%Guardian Angel%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xrn]: %GOLD%Crown of Thieves%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI tbl]: %GOLD%Goldwrap%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uhg]: %GOLD%Steelrend%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ama]: %GOLD%Titan's Revenge%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI pa9]: %GOLD%Herald of Zakarum%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 6cs]: %GOLD%Ondal's Wisdom%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI umg]: %GOLD%Soul Drainer%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7sp]: %GOLD%Demon Limb%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uhm]: %GOLD%Nightwing's Veil or Veil of Steel%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7cr]: %GOLD%Lightsabre or Azurewrath%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xts]: %GOLD%Radament's Sphere%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI upl]: %GOLD%Arkaine's Valor%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI hgl]: %GOLD%Frostburn%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI amf]: %GOLD%Thunderstroke%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uhb]: %GOLD%Shadow Dancer%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI oba]: %GOLD%The Oculus%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 9fc]: %GOLD%Blade of Ali Baba%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 9bs]: %GOLD%Headstriker%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI umb]: %GOLD%Marrowwalk%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI obc]: %GOLD%Eschuta's Temper%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7gd]: %GOLD%The Grandfather%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI ci2]: %GOLD%Kira's Guardian%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7pa]: %GOLD%Tomb Reaver%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI rxb]: %GOLD%Doomslinger%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 9tw]: %GOLD%Bartuc's Cut-Throat%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xtp]: %GOLD%Que-Hegan's Wisdom%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI dre]: %GOLD%Ravenlore%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xlm]: %GOLD%Stealskull%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 8hx]: %GOLD%Buriza-Do Kyanon%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xpl]: %GOLD%Skullder's Ire%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI hbt]: %GOLD%Tearhaunch%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 6ws]: %GOLD%Mang Song's Lesson%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI uul]: %GOLD%Steel Carapace%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xow]: %GOLD%Gerke's Sanctuary%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI xvb]: %GOLD%Waterwalk%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7dg]: %GOLD%Wizardspike%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI nee]: %GOLD%Boneflame%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI 7gm]: %GOLD%Earth Shifter or The Cranium Basher%!BASENAME!% <<GOODUNI>>
+ItemDisplay[UNI stu]: %GOLD%Twitchthroe%!BASENAME!% <<GOODUNI>>
+// Normal-grade uniques with a few wearers, then every other exceptional or elite one, unstyled
+ItemDisplay[UNI vgl]: %GOLD%Bloodfist
+ItemDisplay[UNI tbt]: %GOLD%Goblin Toe
+ItemDisplay[UNI dgr]: %GOLD%Gull
+ItemDisplay[UNI mbl]: %GOLD%Nightsmoke
+ItemDisplay[UNI (EXC OR ELT)]: %GOLD%%NAME%
+ItemDisplay[UNI NORM]:
+ItemDisplay[UNI]: %GOLD%%NAME%
+
+//-------------------------------------------------------- SETS
+ItemDisplay[SET ID]: %NAME%
+ItemDisplay[SET (rin OR amu)]: %GREEN%Set %NAME% <<GOODSET>>
+ItemDisplay[SET ETH]:
+ItemDisplay[SET xsk]: %NL% %GREEN%Tal Rasha's Horadric Crest%!BASENAME!% %NL%%NL% <<TOPSET>>
+ItemDisplay[SET xmg]: %NL% %GREEN%Trang-Oul's Claws%!BASENAME!% %NL%%NL% <<TOPSET>>
+ItemDisplay[SET ulg]: %NL% %GREEN%Laying of Hands%!BASENAME!% %NL%%NL% <<TOPSET>>
+ItemDisplay[SET xtb]: %NL% %GREEN%Aldur's Advance%!BASENAME!% %NL%%NL% <<TOPSET>>
+ItemDisplay[SET xmb]: %GREEN%Natalya's Soul%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET uth]: %GREEN%Tal Rasha's Guardianship%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET xh9]: %GREEN%Natalya's Totem%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET 7qr]: %GREEN%Natalya's Mark%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET ucl]: %GREEN%Natalya's Shadow%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET zmb]: %GREEN%Tal Rasha's Fine-Spun Cloth%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET utc]: %GREEN%Trang-Oul's Girth%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET xhm]: %GREEN%Guillaume's Face%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET zhb]: %GREEN%Immortal King's Detail%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET xul]: %GREEN%Trang-Oul's Scales%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET uh9]: %GREEN%Trang-Oul's Guise%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET oba]: %GREEN%Tal Rasha's Lidless Eye%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET ne9]: %GREEN%Trang-Oul's Wing%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET xhg]: %GREEN%Immortal King's Forge%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET xhb]: %GREEN%Immortal King's Pillar%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET ba5]: %GREEN%Immortal King's Will%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET 6cs]: %GREEN%Naj's Puzzler%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET 7m7]: %GREEN%Immortal King's Stone Crusher%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET uar]: %GREEN%Immortal King's Soul Cage%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET ult]: %GREEN%Naj's Light Plate%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET zvb]: %GREEN%M'avina's Tenet%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET uld]: %GREEN%M'avina's Embrace%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET ci3]: %GREEN%M'avina's True Sight%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET umc]: %GREEN%Credendum%!BASENAME!% <<GOODSET>>
+ItemDisplay[SET tow]: %GREEN%Sigon's Guard
+ItemDisplay[SET tbt]: %GREEN%Vidala's Fetlock
+ItemDisplay[SET kit]: %GREEN%Milabrega's Orb
+ItemDisplay[SET (EXC OR ELT)]: %GREEN%%NAME%
+ItemDisplay[SET NORM]:
+ItemDisplay[SET]: %GREEN%%NAME%
+
+//-------------------------------------------------------- CHARMS
+ItemDisplay[MAG ID cm3 (TABSK0>0 OR TABSK1>0 OR TABSK2>0 OR TABSK8>0 OR TABSK9>0 OR TABSK10>0 OR TABSK16>0 OR TABSK17>0 OR TABSK18>0 OR TABSK24>0 OR TABSK25>0 OR TABSK26>0 OR TABSK32>0 OR TABSK33>0 OR TABSK34>0 OR TABSK40>0 OR TABSK41>0 OR TABSK42>0 OR TABSK48>0 OR TABSK49>0 OR TABSK50>0)]: %NAME% <<KEEPER>>
+ItemDisplay[MAG ID cm3 (STAT22>8 OR RES>2)]: %NAME% <<KEEPER>>
+ItemDisplay[MAG ID cm1 (STAT22=3 OR STAT58>205 OR LIFE>18 OR RES>2 OR LRES>7 OR FRES>7 OR PRES>7 OR CRES>7 OR MFIND>4)]: %NAME% <<KEEPER>>
+ItemDisplay[MAG ID cm3 ILVL>90]: %NAME% %!ILVL!% %GREEN%Reroll
+ItemDisplay[MAG !ID (cm1 OR cm3)]: %BLUE%%NAME% %!ILVL!% <<KEEPER>>
+ItemDisplay[MAG ID (cm1 OR cm3)]: %GRAY%%NAME%
+ItemDisplay[MAG cm2]:
+
+//-------------------------------------------------------- JEWELS: all shown, every craft uses one
+ItemDisplay[MAG ID jew (ED>37 OR STAT22>27)]: %NAME% <<KEEPER>>
+ItemDisplay[RARE ID jew (ED>27 OR MAEK>1) FHR=7 RES>7]: %NAME% <<KEEPER>>
+ItemDisplay[!ID jew]: %NAME% <<GEM>>
+ItemDisplay[jew]: %NAME% %GRAY%[craft]
+
+//-------------------------------------------------------- RARE, CRAFTED AND MAGIC KEEPERS (identified)
+ItemDisplay[!ETH (RARE OR CRAFT) ID rin STAT60>2 STAT62>2]: %NAME% %NL%%RED%Dual Leech <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID rin FCR>9 (RES>4 OR STR>14 OR LIFE>19)]: %NAME% %NL%%PURPLE%FCR <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID amu (CLSK0=2 OR CLSK1=2 OR CLSK2=2 OR CLSK3=2 OR CLSK4=2 OR CLSK5=2 OR CLSK6=2 OR TABSK0=2 OR TABSK1=2 OR TABSK2=2 OR TABSK8=2 OR TABSK9=2 OR TABSK10=2 OR TABSK16=2 OR TABSK17=2 OR TABSK18=2 OR TABSK24=2 OR TABSK25=2 OR TABSK26=2 OR TABSK32=2 OR TABSK33=2 OR TABSK34=2 OR TABSK40=2 OR TABSK41=2 OR TABSK42=2 OR TABSK48=2 OR TABSK49=2 OR TABSK50=2)]: %NAME% %NL%%PURPLE%+2 Skills <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID EQ7 (FCR=20 OR FRW>19) (CLSK0=2 OR CLSK1=2 OR CLSK2=2 OR CLSK3=2 OR CLSK4=2 OR CLSK5=2 OR CLSK6=2 OR TABSK0=2 OR TABSK1=2 OR TABSK2=2 OR TABSK8=2 OR TABSK9=2 OR TABSK10=2 OR TABSK16=2 OR TABSK17=2 OR TABSK18=2 OR TABSK24=2 OR TABSK25=2 OR TABSK26=2 OR TABSK32=2 OR TABSK33=2 OR TABSK34=2 OR TABSK40=2 OR TABSK41=2 OR TABSK42=2 OR TABSK48=2 OR TABSK49=2 OR TABSK50=2)]: %NAME% %NL%%PURPLE%+2 Skills <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID EQ5 FRW>9 ((FRES>0 AND LRES>0 AND CRES>0) OR (FRES>0 AND LRES>0 AND PRES>0) OR (FRES>0 AND CRES>0 AND PRES>0) OR (LRES>0 AND CRES>0 AND PRES>0))]: %NAME% %NL%%PURPLE%Tri Res <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID EQ5 FRW>19 MFIND>14]: %NAME% %NL%%PURPLE%FRW + MF <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID EQ4 IAS=20 (TABSK0=2 OR TABSK2=2 OR TABSK50=2)]: %NAME% %NL%%PURPLE%+2 / 20 IAS <<KEEPER>>
+ItemDisplay[!ETH (RARE OR CRAFT) ID EQ4 ((FRES>0 AND LRES>0 AND CRES>0) OR (FRES>0 AND LRES>0 AND PRES>0) OR (FRES>0 AND CRES>0 AND PRES>0) OR (LRES>0 AND CRES>0 AND PRES>0))]: %NAME% %NL%%PURPLE%Tri Res <<KEEPER>>
+ItemDisplay[MAG ID EQ4 !ETH IAS=20 (TABSK0=3 OR TABSK2=3 OR TABSK50=3)]: %NAME% %NL%%PURPLE%+3 / 20 IAS <<KEEPER>>
+ItemDisplay[MAG ID amu ALLSK>0]: %NAME% %NL%%PURPLE%+All Skills <<KEEPER>>
+ItemDisplay[MAG ID amu (TABSK0=3 OR TABSK1=3 OR TABSK2=3 OR TABSK8=3 OR TABSK9=3 OR TABSK10=3 OR TABSK16=3 OR TABSK17=3 OR TABSK18=3 OR TABSK24=3 OR TABSK25=3 OR TABSK26=3 OR TABSK32=3 OR TABSK33=3 OR TABSK34=3 OR TABSK40=3 OR TABSK41=3 OR TABSK42=3 OR TABSK48=3 OR TABSK49=3 OR TABSK50=3)]: %NAME% %NL%%PURPLE%+3 Tab {{CRAFT_AMULET}} <<KEEPER>>
+ItemDisplay[MAG ID WEAPON TABSK34=3]: %NAME% %NL%%PURPLE%BO Stick <<KEEPER>>
+ItemDisplay[MAG ID WP12 (CHSK91>0 OR TABSK16=3 OR SKILL("Hemorrhage")=3)]: %NAME% %NL%%PURPLE%Lower Resist / Curse / Hemo Wand <<KEEPER>>
+ItemDisplay[(MAG OR RARE) ID (am5 OR ama OR amf) TABSK2>2 IAS>29]: %NAME% <<KEEPER>>
+ItemDisplay[(MAG OR RARE) ID (oba OR obf OR ob5) FCR>11 (CLSK1>1 OR TABSK8>1 OR TABSK9>1 OR TABSK10>1)]: %NAME% <<KEEPER>>
+ItemDisplay[(MAG OR RARE OR CRAFT) ID (aqv OR cqv OR aq2 OR cq2) (ALLSK>0 OR TABSK0>0 OR STAT218>2)]: %NAME% <<KEEPER>>
+ItemDisplay[RARE ID !ETH ELT WEAPON ED>249]: %NAME% <<KEEPER>>
+ItemDisplay[CRAFT]: %ORANGE%%NAME%
+
+//-------------------------------------------------------- CRAFTING BASES (magic)
+ItemDisplay[MAG !ETH ILVL>71 (7tw OR 7m7 OR 7gm OR 7cr OR 7p7 OR 6ws OR amf OR amc OR 7ws OR 7gd OR 7wc OR 7ga OR 7wa)]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_WEAPON}} <<CRAFTBASE>>
+ItemDisplay[MAG !ETH ILVL>71 uvg]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_GLOVES}} <<CRAFTBASE>>
+ItemDisplay[MAG !ETH ILVL>71 ulb]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_BOOTS}} <<CRAFTBASE>>
+ItemDisplay[MAG !ETH ILVL>71 uvc]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_BELT}} <<CRAFTBASE>>
+ItemDisplay[MAG ILVL>84 (aqv OR cqv OR aq2 OR cq2)]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_QUIVER}} <<CRAFTBASE>>
+ItemDisplay[MAG ILVL>84 rin]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_RING}} <<CRAFTBASE>>
+ItemDisplay[MAG ILVL>84 amu]: %ORANGE%Craft: %BLUE%%NAME% %!ILVL!% {{CRAFT_AMULET}} <<CRAFTBASE>>
+ItemDisplay[MAG !ID !ETH ama]: %BLUE%%NAME% %!ILVL!%
+
+//-------------------------------------------------------- RARES WORTH IDENTIFYING
+ItemDisplay[RARE !ID (rin OR amu OR EQ7)]: %YELLOW%%NAME% %!ILVL!% <<KEEPER>>
+ItemDisplay[RARE !ID !ETH (EQ4 OR EQ5)]: %YELLOW%%NAME%
+ItemDisplay[RARE !ID (aqv OR cqv OR aq2 OR cq2)]: %YELLOW%%NAME%
+ItemDisplay[RARE !ID !ETH ELT (CL1 OR CL4 OR CL5 OR CL6 OR CL7)]: %YELLOW%%NAME%
+ItemDisplay[RARE !ID !ETH (7p7 OR 7gm OR 7gd OR 7gi OR 7h7 OR 7ga OR 6ws OR 7cr OR 7wa OR 7m7)]: %YELLOW%%NAME%
+ItemDisplay[RARE ID (rin OR amu)]: %NAME%
+
+//-------------------------------------------------------- RUNEWORD BASES
+// Class items (specific skills first)
+ItemDisplay[NMAG !INF CL5 !ETH (SOCK=0 OR SOCK=3) SKILL("Claws of Thunder")>1 SKILL("Blades of Ice")>1]: %SAGE%CoT + BoI Claw %!SOCK!%%!BASENAME!% {Mosaic: Mal Gul Amn} <<BASE>>
+ItemDisplay[NMAG !INF CL5 !ETH (SOCK=0 OR SOCK=3) SKILL("Fists of Fire")>1 (SKILL("Claws of Thunder")>1 OR SKILL("Blades of Ice")>1)]: %SAGE%FoF Mosaic Claw %!SOCK!%%!BASENAME!% {Mosaic: Mal Gul Amn} <<BASE>>
+ItemDisplay[NMAG !INF CL5 !ETH (SOCK=0 OR SOCK=3) SKILL("Lightning Sentry")=3 SKILL("Death Sentry")=3]: %SAGE%Light + Death Sentry Claw %!SOCK!%%!BASENAME!% {Chaos: Fal Ohm Um} <<BASE>>
+ItemDisplay[NMAG !INF CL5 !ETH (SOCK=0 OR SOCK=3) (SKILL("Blade Shield")=3 OR SKILL("Wake of Fire")=3 OR SKILL("Shadow Master")=3)]: %SAGE%Trap / Blade Shield Claw %!SOCK!%%!BASENAME!% {Plague: Cham Shael Um} <<BASE>>
+ItemDisplay[NMAG !INF CL1 (SOCK=0 OR SOCK=3) (SKILL("Volcano")=3 OR SKILL("Fire Claws")=3)]: %SAGE%Fire Druid Pelt %!SOCK!%%!BASENAME!% {Flickering Flame: Nef Pul Vex} <<BASE>>
+ItemDisplay[NMAG !INF CL1 (SOCK=0 OR SOCK=3) SKILL("Rabies")=3]: %SAGE%Shapeshift Pelt %!SOCK!%%!BASENAME!% {Metamorphosis: Io Cham Fal} <<BASE>>
+ItemDisplay[NMAG !INF WP12 SOCK=2 SKILL("Bone Spear")=3]: %SAGE%Bone Spear Wand %!SOCK!%%!BASENAME!% {White: Dol Io} <<BASE>>
+ItemDisplay[NMAG !INF WP11 (SOCK=0 OR SOCK=4) SKILL("Energy Shield")=3]: %SAGE%Energy Shield Staff %!SOCK!%%!BASENAME!% {Memory: Lum Io Sol Eth} <<BASE>>
+ItemDisplay[NMAG !INF WP13 SOCK=4 SKILL("Blessed Hammer")=3 SKILL("Concentration")=3]: %SAGE%Hammerdin Scepter %!SOCK!%%!BASENAME!% {Phoenix: Vex Vex Lo Jah} <<BASE>>
+ItemDisplay[NMAG !INF ETH (paf OR pab OR pac) RES>39 (SOCK=0 OR SOCK=4)]: %SAGE%ETH Exile Shield %!SOCK!%%!BASENAME!% {Exile: Vex Ohm Ist Dol} <<BASE>>
+ItemDisplay[NMAG !INF !ETH CL3 RES>39 (SOCK=0 OR SOCK=4)]: %SAGE%Paladin Shield %WHITE%%RES%%SAGE% res %!SOCK!%%!BASENAME!% {Spirit: Tal Thul Ort Amn%NL%Phoenix: Vex Vex Lo Jah} <<BASE>>
+ItemDisplay[NMAG !INF (amb OR amc) SOCK=4 TABSK0=3]: %SAGE%Faith Bow %!SOCK!%%!BASENAME!% {Faith: Ohm Jah Lem Eld} <<BASE>>
+ItemDisplay[NMAG !INF (amd OR ame) ETH SOCK=6 TABSK2=3]: %SAGE%ETH Spearzon Base %!SOCK!%%!BASENAME!% {Breath of the Dying: Vex Hel El Eld Zod Eth} <<BASE>>
+// Shields and armor
+ItemDisplay[NMAG !INF uit !ETH SOCK=0 STAT91<-8]: %SAGE%Low-Req Monarch %!SOCK!%%!BASENAME!% {Spirit: Tal Thul Ort Amn%NL%Phoenix: Vex Vex Lo Jah} <<BASE>>
+ItemDisplay[NMAG !INF uit SOCK=4]: %SAGE%4os Monarch %!SOCK!%%!BASENAME!% {Spirit: Tal Thul Ort Amn%NL%Phoenix: Vex Vex Lo Jah} <<BASE>>
+ItemDisplay[NMAG !INF !ETH SOCK=3 (xtp OR uui OR utp OR gth OR ula)]: %SAGE%3os Armor %!SOCK!%%!BASENAME!% {Enigma: Jah Ith Ber} <<BASE>>
+ItemDisplay[NMAG !INF !ETH SOCK=4 (utp OR uui OR utu OR urs OR uar OR xtp)]: %SAGE%4os Armor %!SOCK!%%!BASENAME!% {Fortitude: El Sol Dol Lo%NL%Chains of Honor: Dol Um Ber Ist} <<BASE>>
+ItemDisplay[NMAG !INF ETH (uar OR utp OR uld OR urs OR uhn OR ult OR uth OR upl OR utu OR ucl OR uui OR ung) (SOCK=0 OR SOCK=3 OR SOCK=4)]: %SAGE%ETH Merc Armor %!SOCK!%%!BASENAME!% {3os Treachery: Shael Thul Lem%NL%4os Fortitude: El Sol Dol Lo} <<BASE>>
+// Weapons
+ItemDisplay[NMAG !INF !ETH (7cr OR 7wa) SOCK=5]: %SAGE%Grief Base %!SOCK!%%!BASENAME!% {Grief: Eth Tir Lo Mal Ral} <<BASE>>
+ItemDisplay[NMAG !INF !ETH 7wa SOCK=6]: %SAGE%6os Berserker Axe %!SOCK!%%!BASENAME!% {Silence: Dol Eld Hel Ist Tir Vex} <<BASE>>
+ItemDisplay[NMAG !INF ETH 72h SOCK=3]: %SAGE%ETH Merc Lawbringer %!SOCK!%%!BASENAME!% {Lawbringer: Amn Lem Ko} <<BASE>>
+ItemDisplay[NMAG !INF 7cr SOCK=6]: %SAGE%6os Phase Blade %!SOCK!%%!BASENAME!% {Silence: Dol Eld Hel Ist Tir Vex%NL%Last Wish: Jah Mal Jah Sur Jah Ber} <<BASE>>
+ItemDisplay[NMAG !INF ETH 7wa SOCK=5]: %SAGE%ETH Death Base %!SOCK!%%!BASENAME!% {Death: Hel El Vex Ort Gul} <<BASE>>
+ItemDisplay[NMAG !INF ETH (7gd OR 7p7 OR 6ws OR 7wa OR 7gm) (SOCK=0 OR SOCK=6)]: %SAGE%ETH 6os Weapon %!SOCK!%%!BASENAME!% {Breath of the Dying: Vex Hel El Eld Zod Eth} <<BASE>>
+ItemDisplay[NMAG !INF ETH (7br OR 7s8 OR 7wc OR 7vo OR 7h7 OR 7pa) SOCK=4]: %SAGE%ETH Merc Weapon %!SOCK!%%!BASENAME!% {Insight: Ral Tir Tal Sol%NL%Infinity: Ber Mal Ber Ist} <<BASE>>
+ItemDisplay[NMAG !INF ETH (7br OR 7s8 OR 7wc OR 7vo OR 7h7 OR 7pa) SOCK=5]: %SAGE%ETH Doom Base %!SOCK!%%!BASENAME!% {Doom: Hel Ohm Um Lo Cham} <<BASE>>
+ItemDisplay[NMAG !INF fla SOCK=4]: %SAGE%HotO Base %!SOCK!%%!BASENAME!% {Heart of the Oak: Ko Vex Pul Thul} <<BASE>>
+ItemDisplay[NMAG !INF (crs OR fla) SOCK=5]: %SAGE%CTA Base %!SOCK!%%!BASENAME!% {Call to Arms: Amn Ral Mal Ist Ohm} <<BASE>>
+// Cheap but common runewords, unstyled
+ItemDisplay[NMAG !INF wsp SOCK=4]: %SAGE%%NAME% %!SOCK!% {Holy Thunder: Eth Ral Ort Tal}
+ItemDisplay[NMAG !INF (sbw OR hbw) SOCK=3]: %SAGE%%NAME% %!SOCK!% {Edge: Tir Tal Amn}
+ItemDisplay[NMAG !INF crs SOCK=4]: %SAGE%%NAME% %!SOCK!% {Spirit: Tal Thul Ort Amn}
+
+//-------------------------------------------------------- HIDE EVERYTHING ELSE THAT IS EQUIPMENT
+ItemDisplay[(NMAG OR MAG OR RARE) (WEAPON OR ARMOR OR EQ1 OR EQ2 OR EQ3 OR EQ4 OR EQ5 OR EQ6 OR EQ7)]:
+ItemDisplay[(NMAG OR MAG OR RARE) (rin OR amu OR aqv OR cqv OR aq2 OR cq2)]:
+
+//-------------------------------------------------------- SAFETY NET: anything not covered above stays visible
+ItemDisplay[]: %NAME%
