@@ -1,0 +1,2990 @@
+[
+ {
+  "code": "0sc",
+  "name": "Scroll of Knowledge"
+ },
+ {
+  "code": "2ax",
+  "name": "Double Axe"
+ },
+ {
+  "code": "2hs",
+  "name": "Two-Handed Sword"
+ },
+ {
+  "code": "6bs",
+  "name": "Shillelagh"
+ },
+ {
+  "code": "6cb",
+  "name": "Great Bow"
+ },
+ {
+  "code": "6cs",
+  "name": "Elder Staff"
+ },
+ {
+  "code": "6hb",
+  "name": "Blade Bow"
+ },
+ {
+  "code": "6hx",
+  "name": "Colossus Crossbow"
+ },
+ {
+  "code": "6l7",
+  "name": "Crusader Bow"
+ },
+ {
+  "code": "6lb",
+  "name": "Shadow Bow"
+ },
+ {
+  "code": "6ls",
+  "name": "Stalagmite"
+ },
+ {
+  "code": "6lw",
+  "name": "Hydra Bow"
+ },
+ {
+  "code": "6lx",
+  "name": "Pellet Bow"
+ },
+ {
+  "code": "6mx",
+  "name": "Gorgon Crossbow"
+ },
+ {
+  "code": "6rx",
+  "name": "Demon Crossbow"
+ },
+ {
+  "code": "6s7",
+  "name": "Diamond Bow"
+ },
+ {
+  "code": "6sb",
+  "name": "Spider Bow"
+ },
+ {
+  "code": "6ss",
+  "name": "Walking Stick"
+ },
+ {
+  "code": "6sw",
+  "name": "Ward Bow"
+ },
+ {
+  "code": "6ws",
+  "name": "Archon Staff"
+ },
+ {
+  "code": "72a",
+  "name": "Ettin Axe"
+ },
+ {
+  "code": "72h",
+  "name": "Legend Sword"
+ },
+ {
+  "code": "7ar",
+  "name": "Suwayyah"
+ },
+ {
+  "code": "7ax",
+  "name": "Small Crescent"
+ },
+ {
+  "code": "7b7",
+  "name": "Champion Sword"
+ },
+ {
+  "code": "7b8",
+  "name": "Winged Axe"
+ },
+ {
+  "code": "7ba",
+  "name": "Silver-edged Axe"
+ },
+ {
+  "code": "7bk",
+  "name": "Winged Knife"
+ },
+ {
+  "code": "7bl",
+  "name": "Legend Spike"
+ },
+ {
+  "code": "7br",
+  "name": "Mancatcher"
+ },
+ {
+  "code": "7bs",
+  "name": "Conquest Sword"
+ },
+ {
+  "code": "7bt",
+  "name": "Decapitator"
+ },
+ {
+  "code": "7bw",
+  "name": "Lich Wand"
+ },
+ {
+  "code": "7cl",
+  "name": "Truncheon"
+ },
+ {
+  "code": "7cm",
+  "name": "Highland Blade"
+ },
+ {
+  "code": "7cr",
+  "name": "Phase Blade"
+ },
+ {
+  "code": "7cs",
+  "name": "Battle Cestus"
+ },
+ {
+  "code": "7dg",
+  "name": "Bone Knife"
+ },
+ {
+  "code": "7di",
+  "name": "Mithril Point"
+ },
+ {
+  "code": "7fb",
+  "name": "Colossus Sword"
+ },
+ {
+  "code": "7fc",
+  "name": "Hydra Edge"
+ },
+ {
+  "code": "7fl",
+  "name": "Scourge"
+ },
+ {
+  "code": "7ga",
+  "name": "Champion Axe"
+ },
+ {
+  "code": "7gd",
+  "name": "Colossus Blade"
+ },
+ {
+  "code": "7gi",
+  "name": "Glorious Axe"
+ },
+ {
+  "code": "7gl",
+  "name": "Ghost Glaive"
+ },
+ {
+  "code": "7gm",
+  "name": "Thunder Maul"
+ },
+ {
+  "code": "7gs",
+  "name": "Balrog Blade"
+ },
+ {
+  "code": "7gw",
+  "name": "Unearthed Wand"
+ },
+ {
+  "code": "7h7",
+  "name": "Great Poleaxe"
+ },
+ {
+  "code": "7ha",
+  "name": "Tomahawk"
+ },
+ {
+  "code": "7ja",
+  "name": "Hyperion Javelin"
+ },
+ {
+  "code": "7kr",
+  "name": "Fanged Knife"
+ },
+ {
+  "code": "7la",
+  "name": "Feral Axe"
+ },
+ {
+  "code": "7ls",
+  "name": "Cryptic Sword"
+ },
+ {
+  "code": "7lw",
+  "name": "Feral Claws"
+ },
+ {
+  "code": "7m7",
+  "name": "Ogre Maul"
+ },
+ {
+  "code": "7ma",
+  "name": "Reinforced Mace"
+ },
+ {
+  "code": "7mp",
+  "name": "War Spike"
+ },
+ {
+  "code": "7mt",
+  "name": "Devil Star"
+ },
+ {
+  "code": "7o7",
+  "name": "Ogre Axe"
+ },
+ {
+  "code": "7p7",
+  "name": "War Pike"
+ },
+ {
+  "code": "7pa",
+  "name": "Cryptic Axe"
+ },
+ {
+  "code": "7pi",
+  "name": "Stygian Pilum"
+ },
+ {
+  "code": "7qr",
+  "name": "Scissors Suwayyah"
+ },
+ {
+  "code": "7qs",
+  "name": "Seraph Rod"
+ },
+ {
+  "code": "7s7",
+  "name": "Balrog Spear"
+ },
+ {
+  "code": "7s8",
+  "name": "Thresher"
+ },
+ {
+  "code": "7sb",
+  "name": "Elegant Blade"
+ },
+ {
+  "code": "7sc",
+  "name": "Mighty Scepter"
+ },
+ {
+  "code": "7sm",
+  "name": "Ataghan"
+ },
+ {
+  "code": "7sp",
+  "name": "Tyrant Club"
+ },
+ {
+  "code": "7sr",
+  "name": "Hyperion Spear"
+ },
+ {
+  "code": "7ss",
+  "name": "Falcata"
+ },
+ {
+  "code": "7st",
+  "name": "Ghost Spear"
+ },
+ {
+  "code": "7ta",
+  "name": "Flying Axe"
+ },
+ {
+  "code": "7tk",
+  "name": "Flying Knife"
+ },
+ {
+  "code": "7tr",
+  "name": "Stygian Pike"
+ },
+ {
+  "code": "7ts",
+  "name": "Winged Harpoon"
+ },
+ {
+  "code": "7tw",
+  "name": "Runic Talons"
+ },
+ {
+  "code": "7vo",
+  "name": "Colossus Voulge"
+ },
+ {
+  "code": "7wa",
+  "name": "Berserker Axe"
+ },
+ {
+  "code": "7wb",
+  "name": "Wrist Sword"
+ },
+ {
+  "code": "7wc",
+  "name": "Giant Thresher"
+ },
+ {
+  "code": "7wd",
+  "name": "Mythical Sword"
+ },
+ {
+  "code": "7wh",
+  "name": "Legendary Mallet"
+ },
+ {
+  "code": "7wn",
+  "name": "Polished Wand"
+ },
+ {
+  "code": "7ws",
+  "name": "Caduceus"
+ },
+ {
+  "code": "7xf",
+  "name": "War Fist"
+ },
+ {
+  "code": "7yw",
+  "name": "Ghost Wand"
+ },
+ {
+  "code": "8bs",
+  "name": "Gothic Staff"
+ },
+ {
+  "code": "8cb",
+  "name": "Double Bow"
+ },
+ {
+  "code": "8cs",
+  "name": "Cedar Staff"
+ },
+ {
+  "code": "8hb",
+  "name": "Razor Bow"
+ },
+ {
+  "code": "8hx",
+  "name": "Ballista"
+ },
+ {
+  "code": "8l8",
+  "name": "Large Siege Bow"
+ },
+ {
+  "code": "8lb",
+  "name": "Cedar Bow"
+ },
+ {
+  "code": "8ls",
+  "name": "Quarterstaff"
+ },
+ {
+  "code": "8lw",
+  "name": "Gothic Bow"
+ },
+ {
+  "code": "8lx",
+  "name": "Arbalest"
+ },
+ {
+  "code": "8mx",
+  "name": "Siege Crossbow"
+ },
+ {
+  "code": "8rx",
+  "name": "Chu-Ko-Nu"
+ },
+ {
+  "code": "8s8",
+  "name": "Short Siege Bow"
+ },
+ {
+  "code": "8sb",
+  "name": "Edge Bow"
+ },
+ {
+  "code": "8ss",
+  "name": "Jo Staff"
+ },
+ {
+  "code": "8sw",
+  "name": "Rune Bow"
+ },
+ {
+  "code": "8ws",
+  "name": "Rune Staff"
+ },
+ {
+  "code": "92a",
+  "name": "Twin Axe"
+ },
+ {
+  "code": "92h",
+  "name": "Espandon"
+ },
+ {
+  "code": "9ar",
+  "name": "Quhab"
+ },
+ {
+  "code": "9ax",
+  "name": "Cleaver"
+ },
+ {
+  "code": "9b7",
+  "name": "Lochaber Axe"
+ },
+ {
+  "code": "9b8",
+  "name": "Hurlbat"
+ },
+ {
+  "code": "9b9",
+  "name": "Gothic Sword"
+ },
+ {
+  "code": "9ba",
+  "name": "Bearded Axe"
+ },
+ {
+  "code": "9bk",
+  "name": "War Dart"
+ },
+ {
+  "code": "9bl",
+  "name": "Stilleto"
+ },
+ {
+  "code": "9br",
+  "name": "War Fork"
+ },
+ {
+  "code": "9bs",
+  "name": "Battle Sword"
+ },
+ {
+  "code": "9bt",
+  "name": "Tabar"
+ },
+ {
+  "code": "9bw",
+  "name": "Tomb Wand"
+ },
+ {
+  "code": "9cl",
+  "name": "Cudgel"
+ },
+ {
+  "code": "9cm",
+  "name": "Dacian Falx"
+ },
+ {
+  "code": "9cr",
+  "name": "Dimensional Blade"
+ },
+ {
+  "code": "9cs",
+  "name": "Hand Scythe"
+ },
+ {
+  "code": "9dg",
+  "name": "Poignard"
+ },
+ {
+  "code": "9di",
+  "name": "Rondel"
+ },
+ {
+  "code": "9fb",
+  "name": "Zweihander"
+ },
+ {
+  "code": "9fc",
+  "name": "Tulwar"
+ },
+ {
+  "code": "9fl",
+  "name": "Knout"
+ },
+ {
+  "code": "9ga",
+  "name": "Gothic Axe"
+ },
+ {
+  "code": "9gd",
+  "name": "Executioner Sword"
+ },
+ {
+  "code": "9gi",
+  "name": "Ancient Axe"
+ },
+ {
+  "code": "9gl",
+  "name": "Spiculum"
+ },
+ {
+  "code": "9gm",
+  "name": "Martel de Fer"
+ },
+ {
+  "code": "9gs",
+  "name": "Tusk Sword"
+ },
+ {
+  "code": "9gw",
+  "name": "Grave Wand"
+ },
+ {
+  "code": "9h9",
+  "name": "Bec-de-Corbin"
+ },
+ {
+  "code": "9ha",
+  "name": "Hatchet"
+ },
+ {
+  "code": "9ja",
+  "name": "War Javelin"
+ },
+ {
+  "code": "9kr",
+  "name": "Cinquedeas"
+ },
+ {
+  "code": "9la",
+  "name": "Military Axe"
+ },
+ {
+  "code": "9ls",
+  "name": "Rune Sword"
+ },
+ {
+  "code": "9lw",
+  "name": "Greater Claws"
+ },
+ {
+  "code": "9m9",
+  "name": "War Club"
+ },
+ {
+  "code": "9ma",
+  "name": "Flanged Mace"
+ },
+ {
+  "code": "9mp",
+  "name": "Crowbill"
+ },
+ {
+  "code": "9mt",
+  "name": "Jagged Star"
+ },
+ {
+  "code": "9p9",
+  "name": "Lance"
+ },
+ {
+  "code": "9pa",
+  "name": "Partizan"
+ },
+ {
+  "code": "9pi",
+  "name": "Great Pilum"
+ },
+ {
+  "code": "9qr",
+  "name": "Scissors Quhab"
+ },
+ {
+  "code": "9qs",
+  "name": "Holy Water Sprinkler"
+ },
+ {
+  "code": "9s8",
+  "name": "Battle Scythe"
+ },
+ {
+  "code": "9s9",
+  "name": "Simbilan"
+ },
+ {
+  "code": "9sb",
+  "name": "Shamshir"
+ },
+ {
+  "code": "9sc",
+  "name": "Rune Scepter"
+ },
+ {
+  "code": "9sm",
+  "name": "Cutlass"
+ },
+ {
+  "code": "9sp",
+  "name": "Barbed Club"
+ },
+ {
+  "code": "9sr",
+  "name": "War Spear"
+ },
+ {
+  "code": "9ss",
+  "name": "Gladius"
+ },
+ {
+  "code": "9st",
+  "name": "Yari"
+ },
+ {
+  "code": "9ta",
+  "name": "Francisca"
+ },
+ {
+  "code": "9tk",
+  "name": "Battle Dart"
+ },
+ {
+  "code": "9tr",
+  "name": "Fuscina"
+ },
+ {
+  "code": "9ts",
+  "name": "Harpoon"
+ },
+ {
+  "code": "9tw",
+  "name": "Greater Talons"
+ },
+ {
+  "code": "9vo",
+  "name": "Bill"
+ },
+ {
+  "code": "9wa",
+  "name": "Naga"
+ },
+ {
+  "code": "9wb",
+  "name": "Wrist Spike"
+ },
+ {
+  "code": "9wc",
+  "name": "Grim Scythe"
+ },
+ {
+  "code": "9wd",
+  "name": "Ancient Sword"
+ },
+ {
+  "code": "9wh",
+  "name": "Battle Hammer"
+ },
+ {
+  "code": "9wn",
+  "name": "Burnt Wand"
+ },
+ {
+  "code": "9ws",
+  "name": "Divine Scepter"
+ },
+ {
+  "code": "9xf",
+  "name": "Fascia"
+ },
+ {
+  "code": "9yw",
+  "name": "Petrified Wand"
+ },
+ {
+  "code": "aar",
+  "name": "Ancient Armor"
+ },
+ {
+  "code": "am1",
+  "name": "Stag Bow"
+ },
+ {
+  "code": "am2",
+  "name": "Reflex Bow"
+ },
+ {
+  "code": "am3",
+  "name": "Maiden Spear"
+ },
+ {
+  "code": "am4",
+  "name": "Maiden Pike"
+ },
+ {
+  "code": "am5",
+  "name": "Maiden Javelin"
+ },
+ {
+  "code": "am6",
+  "name": "Ashwood Bow"
+ },
+ {
+  "code": "am7",
+  "name": "Ceremonial Bow"
+ },
+ {
+  "code": "am8",
+  "name": "Ceremonial Spear"
+ },
+ {
+  "code": "am9",
+  "name": "Ceremonial Pike"
+ },
+ {
+  "code": "ama",
+  "name": "Ceremonial Javelin"
+ },
+ {
+  "code": "amb",
+  "name": "Matriarchal Bow"
+ },
+ {
+  "code": "amc",
+  "name": "Grand Matron Bow"
+ },
+ {
+  "code": "amd",
+  "name": "Matriarchal Spear"
+ },
+ {
+  "code": "ame",
+  "name": "Matriarchal Pike"
+ },
+ {
+  "code": "amf",
+  "name": "Matriarchal Javelin"
+ },
+ {
+  "code": "amu",
+  "name": "Amulet"
+ },
+ {
+  "code": "aq2",
+  "name": "Arrows"
+ },
+ {
+  "code": "aqv",
+  "name": "Rusted Arrows"
+ },
+ {
+  "code": "ass",
+  "name": "Right Click to learn skill of your choice\nBook of Skill"
+ },
+ {
+  "code": "axe",
+  "name": "Axe"
+ },
+ {
+  "code": "axf",
+  "name": "Hatchet Hands"
+ },
+ {
+  "code": "ba1",
+  "name": "Jawbone Cap"
+ },
+ {
+  "code": "ba2",
+  "name": "Fanged Helm"
+ },
+ {
+  "code": "ba3",
+  "name": "Horned Helm"
+ },
+ {
+  "code": "ba4",
+  "name": "Assault Helmet"
+ },
+ {
+  "code": "ba5",
+  "name": "Avenger Guard"
+ },
+ {
+  "code": "ba6",
+  "name": "Jawbone Visor"
+ },
+ {
+  "code": "ba7",
+  "name": "Lion Helm"
+ },
+ {
+  "code": "ba8",
+  "name": "Rage Mask"
+ },
+ {
+  "code": "ba9",
+  "name": "Savage Helmet"
+ },
+ {
+  "code": "baa",
+  "name": "Slayer Guard"
+ },
+ {
+  "code": "bab",
+  "name": "Carnage Helm"
+ },
+ {
+  "code": "bac",
+  "name": "Fury Visor"
+ },
+ {
+  "code": "bad",
+  "name": "Destroyer Helm"
+ },
+ {
+  "code": "bae",
+  "name": "Conqueror Crown"
+ },
+ {
+  "code": "baf",
+  "name": "Guardian Crown"
+ },
+ {
+  "code": "bal",
+  "name": "Balanced Axe"
+ },
+ {
+  "code": "bar",
+  "name": "Bardiche"
+ },
+ {
+  "code": "bax",
+  "name": "Broad Axe"
+ },
+ {
+  "code": "bbb",
+  "name": "Lam Esen's Tome"
+ },
+ {
+  "code": "bet",
+  "name": "Burning Essence of Terror"
+ },
+ {
+  "code": "bey",
+  "name": "Baal's Eye"
+ },
+ {
+  "code": "bhm",
+  "name": "Bone Helm"
+ },
+ {
+  "code": "bkd",
+  "name": "Key to the Cairn Stones"
+ },
+ {
+  "code": "bkf",
+  "name": "Balanced Knife"
+ },
+ {
+  "code": "bks",
+  "name": "Scroll of Inifuss"
+ },
+ {
+  "code": "bld",
+  "name": "Blade"
+ },
+ {
+  "code": "box",
+  "name": "Horadric Cube"
+ },
+ {
+  "code": "bpl",
+  "name": "Large Blue Potion"
+ },
+ {
+  "code": "bps",
+  "name": "Small Blue Potion"
+ },
+ {
+  "code": "brn",
+  "name": "Brandistock"
+ },
+ {
+  "code": "brs",
+  "name": "Breast Plate"
+ },
+ {
+  "code": "brz",
+  "name": "Brain"
+ },
+ {
+  "code": "bsd",
+  "name": "Broad Sword"
+ },
+ {
+  "code": "bsh",
+  "name": "Bone Shield"
+ },
+ {
+  "code": "bst",
+  "name": "Battle Staff"
+ },
+ {
+  "code": "bsw",
+  "name": "Bastard Sword"
+ },
+ {
+  "code": "btl",
+  "name": "Blade Talons"
+ },
+ {
+  "code": "btx",
+  "name": "Battle Axe"
+ },
+ {
+  "code": "buc",
+  "name": "Buckler"
+ },
+ {
+  "code": "bwn",
+  "name": "Bone Wand"
+ },
+ {
+  "code": "cap",
+  "name": "Cap"
+ },
+ {
+  "code": "cbw",
+  "name": "Composite Bow"
+ },
+ {
+  "code": "ceh",
+  "name": "Charged Essence of Hatred"
+ },
+ {
+  "code": "ces",
+  "name": "Cestus"
+ },
+ {
+  "code": "chn",
+  "name": "Chain Mail"
+ },
+ {
+  "code": "ci0",
+  "name": "Circlet"
+ },
+ {
+  "code": "ci1",
+  "name": "Coronet"
+ },
+ {
+  "code": "ci2",
+  "name": "Tiara"
+ },
+ {
+  "code": "ci3",
+  "name": "Diadem"
+ },
+ {
+  "code": "clb",
+  "name": "Club"
+ },
+ {
+  "code": "clm",
+  "name": "Claymore"
+ },
+ {
+  "code": "clw",
+  "name": "Claws"
+ },
+ {
+  "code": "cm0",
+  "name": "Orb Charm"
+ },
+ {
+  "code": "cm1",
+  "name": "Small Charm"
+ },
+ {
+  "code": "cm2",
+  "name": "Large Charm"
+ },
+ {
+  "code": "cm3",
+  "name": "Grand Charm"
+ },
+ {
+  "code": "cm4",
+  "name": "Grand Charm"
+ },
+ {
+  "code": "cq2",
+  "name": "Bolts"
+ },
+ {
+  "code": "cqv",
+  "name": "Rusted Bolts"
+ },
+ {
+  "code": "crn",
+  "name": "Crown"
+ },
+ {
+  "code": "crs",
+  "name": "Crystal Sword"
+ },
+ {
+  "code": "cst",
+  "name": "Gnarled Staff"
+ },
+ {
+  "code": "cx5",
+  "name": "Ã¿c;Orb of Corruption"
+ },
+ {
+  "code": "cx6",
+  "name": "Ã¿c8Diablo's Soulstone"
+ },
+ {
+  "code": "cx7",
+  "name": "Ã¿c8Key of Chaos"
+ },
+ {
+  "code": "cx8",
+  "name": "Ã¿c;Orb of Enchantment"
+ },
+ {
+  "code": "cx9",
+  "name": "Ã¿c;Orb of Alteration"
+ },
+ {
+  "code": "d33",
+  "name": "Decoy Gidbinn"
+ },
+ {
+  "code": "dcz",
+  "name": "dclonegloves"
+ },
+ {
+  "code": "ddz",
+  "name": "dclonetorso"
+ },
+ {
+  "code": "dgr",
+  "name": "Dagger"
+ },
+ {
+  "code": "dhn",
+  "name": "Diablo's Horn"
+ },
+ {
+  "code": "dir",
+  "name": "Dirk"
+ },
+ {
+  "code": "dr1",
+  "name": "              "
+ },
+ {
+  "code": "dr2",
+  "name": "        "
+ },
+ {
+  "code": "dr3",
+  "name": "        "
+ },
+ {
+  "code": "dr4",
+  "name": "            "
+ },
+ {
+  "code": "dr5",
+  "name": "         "
+ },
+ {
+  "code": "dr6",
+  "name": "Alpha Helm"
+ },
+ {
+  "code": "dr7",
+  "name": "Griffon Headdress"
+ },
+ {
+  "code": "dr8",
+  "name": "Hunter's Guise"
+ },
+ {
+  "code": "dr9",
+  "name": "Sacred Feathers"
+ },
+ {
+  "code": "dra",
+  "name": "Totemic Mask"
+ },
+ {
+  "code": "drb",
+  "name": "Blood Spirit"
+ },
+ {
+  "code": "drc",
+  "name": "Sun Spirit"
+ },
+ {
+  "code": "drd",
+  "name": "Earth Spirit"
+ },
+ {
+  "code": "dre",
+  "name": "Sky Spirit"
+ },
+ {
+  "code": "drf",
+  "name": "Dream Spirit"
+ },
+ {
+  "code": "dz2",
+  "name": "dclonehelm"
+ },
+ {
+  "code": "dzz",
+  "name": "dcloneminion"
+ },
+ {
+  "code": "ear",
+  "name": "Ear"
+ },
+ {
+  "code": "elx",
+  "name": "Elixir"
+ },
+ {
+  "code": "eyz",
+  "name": "Eye"
+ },
+ {
+  "code": "fed",
+  "name": "Festering Essence of Destruction"
+ },
+ {
+  "code": "fhl",
+  "name": "Full Helm"
+ },
+ {
+  "code": "fla",
+  "name": "Flail"
+ },
+ {
+  "code": "flb",
+  "name": "Flamberge"
+ },
+ {
+  "code": "flc",
+  "name": "Falchion"
+ },
+ {
+  "code": "fld",
+  "name": "Field Plate"
+ },
+ {
+  "code": "flg",
+  "name": "Flag"
+ },
+ {
+  "code": "fng",
+  "name": "Fang"
+ },
+ {
+  "code": "ful",
+  "name": "Full Plate Mail"
+ },
+ {
+  "code": "g33",
+  "name": "The Gidbinn"
+ },
+ {
+  "code": "g34",
+  "name": "The Golden Bird"
+ },
+ {
+  "code": "gax",
+  "name": "Great Axe"
+ },
+ {
+  "code": "gcb",
+  "name": "Chipped Sapphire"
+ },
+ {
+  "code": "gcg",
+  "name": "Chipped Emerald"
+ },
+ {
+  "code": "gcr",
+  "name": "Chipped Ruby"
+ },
+ {
+  "code": "gcv",
+  "name": "Chipped Amethyst"
+ },
+ {
+  "code": "gcw",
+  "name": "Chipped Diamond"
+ },
+ {
+  "code": "gcy",
+  "name": "Chipped Topaz"
+ },
+ {
+  "code": "gfb",
+  "name": "Flawed Sapphire"
+ },
+ {
+  "code": "gfg",
+  "name": "Flawed Emerald"
+ },
+ {
+  "code": "gfr",
+  "name": "Flawed Ruby"
+ },
+ {
+  "code": "gfv",
+  "name": "Flawed Amethyst"
+ },
+ {
+  "code": "gfw",
+  "name": "Flawed Diamond"
+ },
+ {
+  "code": "gfy",
+  "name": "Flawed Topaz"
+ },
+ {
+  "code": "ghm",
+  "name": "Great Helm"
+ },
+ {
+  "code": "gis",
+  "name": "Giant Sword"
+ },
+ {
+  "code": "gix",
+  "name": "Giant Axe"
+ },
+ {
+  "code": "glb",
+  "name": "Flawless Sapphire"
+ },
+ {
+  "code": "gld",
+  "name": "Gold"
+ },
+ {
+  "code": "glg",
+  "name": "Flawless Emerald"
+ },
+ {
+  "code": "glr",
+  "name": "Flawless Ruby"
+ },
+ {
+  "code": "glv",
+  "name": "Glaive"
+ },
+ {
+  "code": "glw",
+  "name": "Flawless Diamond"
+ },
+ {
+  "code": "gly",
+  "name": "Flawless Topaz"
+ },
+ {
+  "code": "gma",
+  "name": "Great Maul"
+ },
+ {
+  "code": "gpb",
+  "name": "Perfect Sapphire"
+ },
+ {
+  "code": "gpg",
+  "name": "Perfect Emerald"
+ },
+ {
+  "code": "gpl",
+  "name": "Strangling Gas Potion"
+ },
+ {
+  "code": "gpm",
+  "name": "Choking Gas Potion"
+ },
+ {
+  "code": "gpr",
+  "name": "Perfect Ruby"
+ },
+ {
+  "code": "gps",
+  "name": "Rancid Gas Potion"
+ },
+ {
+  "code": "gpv",
+  "name": "Perfect Amethyst"
+ },
+ {
+  "code": "gpw",
+  "name": "Perfect Diamond"
+ },
+ {
+  "code": "gpy",
+  "name": "Perfect Topaz"
+ },
+ {
+  "code": "gsb",
+  "name": "Sapphire"
+ },
+ {
+  "code": "gsc",
+  "name": "Grand Scepter"
+ },
+ {
+  "code": "gsd",
+  "name": "Great Sword"
+ },
+ {
+  "code": "gsg",
+  "name": "Emerald"
+ },
+ {
+  "code": "gsr",
+  "name": "Ruby"
+ },
+ {
+  "code": "gsv",
+  "name": "Amethyst"
+ },
+ {
+  "code": "gsw",
+  "name": "Diamond"
+ },
+ {
+  "code": "gsy",
+  "name": "Topaz"
+ },
+ {
+  "code": "gth",
+  "name": "Gothic Plate"
+ },
+ {
+  "code": "gts",
+  "name": "Gothic Shield"
+ },
+ {
+  "code": "gwn",
+  "name": "Grim Wand"
+ },
+ {
+  "code": "gzv",
+  "name": "Flawless Amethyst"
+ },
+ {
+  "code": "hal",
+  "name": "Halberd"
+ },
+ {
+  "code": "hax",
+  "name": "Hand Axe"
+ },
+ {
+  "code": "hbl",
+  "name": "Plated Belt"
+ },
+ {
+  "code": "hbt",
+  "name": "Greaves"
+ },
+ {
+  "code": "hbw",
+  "name": "Hunter's Bow"
+ },
+ {
+  "code": "hdm",
+  "name": "Horadric Malus"
+ },
+ {
+  "code": "hfh",
+  "name": "hst"
+ },
+ {
+  "code": "hgl",
+  "name": "Gauntlets"
+ },
+ {
+  "code": "hla",
+  "name": "Hard Leather Armor"
+ },
+ {
+  "code": "hlm",
+  "name": "Helm"
+ },
+ {
+  "code": "hp1",
+  "name": "Minor Healing Potion"
+ },
+ {
+  "code": "hp2",
+  "name": "Light Healing Potion"
+ },
+ {
+  "code": "hp3",
+  "name": "Healing Potion"
+ },
+ {
+  "code": "hp4",
+  "name": "Greater Healing Potion"
+ },
+ {
+  "code": "hp5",
+  "name": "Super Healing Potion"
+ },
+ {
+  "code": "hpf",
+  "name": "Full Healing Potion"
+ },
+ {
+  "code": "hpo",
+  "name": "Healing Potion"
+ },
+ {
+  "code": "hrb",
+  "name": "Herb"
+ },
+ {
+  "code": "hrn",
+  "name": "Horn"
+ },
+ {
+  "code": "hrt",
+  "name": "Heart"
+ },
+ {
+  "code": "hst",
+  "name": "msf"
+ },
+ {
+  "code": "hxb",
+  "name": "Heavy Crossbow"
+ },
+ {
+  "code": "ibk",
+  "name": "Tome of Identify"
+ },
+ {
+  "code": "ibk2",
+  "name": "Tome of Identify"
+ },
+ {
+  "code": "ice",
+  "name": "Keep it to thaw Anya\nMalah's Potion"
+ },
+ {
+  "code": "isc",
+  "name": "Scroll of Identify"
+ },
+ {
+  "code": "j34",
+  "name": "A Jade Figurine"
+ },
+ {
+  "code": "jav",
+  "name": "Javelin"
+ },
+ {
+  "code": "jaw",
+  "name": "Jawbone"
+ },
+ {
+  "code": "jew",
+  "name": "Jewel"
+ },
+ {
+  "code": "key",
+  "name": "Key"
+ },
+ {
+  "code": "kit",
+  "name": "Kite Shield"
+ },
+ {
+  "code": "kri",
+  "name": "Kris"
+ },
+ {
+  "code": "ktr",
+  "name": "Katar"
+ },
+ {
+  "code": "lax",
+  "name": "Large Axe"
+ },
+ {
+  "code": "lbb",
+  "name": "Long Battle Bow"
+ },
+ {
+  "code": "lbl",
+  "name": "Sash"
+ },
+ {
+  "code": "lbt",
+  "name": "Boots"
+ },
+ {
+  "code": "lbw",
+  "name": "Long Bow"
+ },
+ {
+  "code": "lea",
+  "name": "Leather Armor"
+ },
+ {
+  "code": "leg",
+  "name": "Wirt's Leg"
+ },
+ {
+  "code": "lgl",
+  "name": "Leather Gloves"
+ },
+ {
+  "code": "lrg",
+  "name": "Large Shield"
+ },
+ {
+  "code": "lsd",
+  "name": "Long Sword"
+ },
+ {
+  "code": "lst",
+  "name": "Long Staff"
+ },
+ {
+  "code": "ltp",
+  "name": "Light Plate"
+ },
+ {
+  "code": "luv",
+  "name": "The Black Tower Key"
+ },
+ {
+  "code": "lwb",
+  "name": "Long War Bow"
+ },
+ {
+  "code": "lxb",
+  "name": "Light Crossbow"
+ },
+ {
+  "code": "ma1",
+  "name": "Tier 2 Relic"
+ },
+ {
+  "code": "ma10",
+  "name": "Icy Cavern Relic"
+ },
+ {
+  "code": "ma11",
+  "name": "Pleasant Pasture Relic"
+ },
+ {
+  "code": "ma12",
+  "name": "Baleful Alcazar Relic"
+ },
+ {
+  "code": "ma13",
+  "name": "Decayed Ziggurat Relic"
+ },
+ {
+  "code": "ma14",
+  "name": "Abyssal Furnace Relic"
+ },
+ {
+  "code": "ma15",
+  "name": "Ravaged Town Relic"
+ },
+ {
+  "code": "ma16",
+  "name": "Festering Tunnels Relic"
+ },
+ {
+  "code": "ma17",
+  "name": "Agony Halls Relic"
+ },
+ {
+  "code": "ma18",
+  "name": "Overgrown Ruin Relic"
+ },
+ {
+  "code": "ma19",
+  "name": "Northern Wall Relic"
+ },
+ {
+  "code": "ma2",
+  "name": "Forgotten Desert Relic"
+ },
+ {
+  "code": "ma20",
+  "name": "Grim Barracks Relic"
+ },
+ {
+  "code": "ma21",
+  "name": "Whispering Cave Relic"
+ },
+ {
+  "code": "ma22",
+  "name": "Hellfire Throne Relic"
+ },
+ {
+  "code": "ma23",
+  "name": "Underground Lake Relic"
+ },
+ {
+  "code": "ma3",
+  "name": "Abandoned Precinct Relic"
+ },
+ {
+  "code": "ma4",
+  "name": "Desecrated Temple Relic"
+ },
+ {
+  "code": "ma5",
+  "name": "Frigid Plateau Relic"
+ },
+ {
+  "code": "ma6",
+  "name": "Ruined Citadel Relic"
+ },
+ {
+  "code": "ma7",
+  "name": "Burnt Forest Relic"
+ },
+ {
+  "code": "ma8",
+  "name": "Musty Crypt Relic"
+ },
+ {
+  "code": "ma9",
+  "name": "Dim Cellar Relic"
+ },
+ {
+  "code": "mac",
+  "name": "Mace"
+ },
+ {
+  "code": "mau",
+  "name": "Maul"
+ },
+ {
+  "code": "maz",
+  "name": "Infernal Trial"
+ },
+ {
+  "code": "mbl",
+  "name": "Belt"
+ },
+ {
+  "code": "mbr",
+  "name": "Mephisto's Brain"
+ },
+ {
+  "code": "mbt",
+  "name": "Chain Boots"
+ },
+ {
+  "code": "mgl",
+  "name": "Chain Gloves"
+ },
+ {
+  "code": "mp1",
+  "name": "Minor Mana Potion"
+ },
+ {
+  "code": "mp2",
+  "name": "Light Mana Potion"
+ },
+ {
+  "code": "mp3",
+  "name": "Mana Potion"
+ },
+ {
+  "code": "mp4",
+  "name": "Greater Mana Potion"
+ },
+ {
+  "code": "mp5",
+  "name": "Super Mana Potion"
+ },
+ {
+  "code": "mpf",
+  "name": "Full Mana Potion"
+ },
+ {
+  "code": "mpi",
+  "name": "Military Pick"
+ },
+ {
+  "code": "mpo",
+  "name": "Mana Potion"
+ },
+ {
+  "code": "msf",
+  "name": "Shaft of the Horadric Staff"
+ },
+ {
+  "code": "msk",
+  "name": "Mask"
+ },
+ {
+  "code": "mss",
+  "name": "Mephisto's Soulstone"
+ },
+ {
+  "code": "mst",
+  "name": "Morning Star"
+ },
+ {
+  "code": "mxb",
+  "name": "Crossbow"
+ },
+ {
+  "code": "ne1",
+  "name": "         "
+ },
+ {
+  "code": "ne2",
+  "name": "          "
+ },
+ {
+  "code": "ne3",
+  "name": "             "
+ },
+ {
+  "code": "ne4",
+  "name": "          "
+ },
+ {
+  "code": "ne5",
+  "name": "         "
+ },
+ {
+  "code": "ne6",
+  "name": "Mummified Trophy"
+ },
+ {
+  "code": "ne7",
+  "name": "Fetish Trophy"
+ },
+ {
+  "code": "ne8",
+  "name": "Sexton Trophy"
+ },
+ {
+  "code": "ne9",
+  "name": "Cantor Trophy"
+ },
+ {
+  "code": "nea",
+  "name": "Hierophant Trophy"
+ },
+ {
+  "code": "neb",
+  "name": "Minion Skull"
+ },
+ {
+  "code": "ned",
+  "name": "Overseer Skull"
+ },
+ {
+  "code": "nee",
+  "name": "Succubus Skull"
+ },
+ {
+  "code": "nef",
+  "name": "Bloodlord Skull"
+ },
+ {
+  "code": "neg",
+  "name": "Hellspawn Skull"
+ },
+ {
+  "code": "ob1",
+  "name": "      "
+ },
+ {
+  "code": "ob2",
+  "name": "       "
+ },
+ {
+  "code": "ob3",
+  "name": "   "
+ },
+ {
+  "code": "ob4",
+  "name": "      "
+ },
+ {
+  "code": "ob5",
+  "name": "          "
+ },
+ {
+  "code": "ob6",
+  "name": "Glowing Orb"
+ },
+ {
+  "code": "ob7",
+  "name": "Crystalline Globe"
+ },
+ {
+  "code": "ob8",
+  "name": "Cloudy Sphere"
+ },
+ {
+  "code": "ob9",
+  "name": "Sparkling Ball"
+ },
+ {
+  "code": "oba",
+  "name": "Swirling Crystal"
+ },
+ {
+  "code": "obb",
+  "name": "Heavenly Stone"
+ },
+ {
+  "code": "obc",
+  "name": "Eldritch Orb"
+ },
+ {
+  "code": "obd",
+  "name": "Demon Heart"
+ },
+ {
+  "code": "obe",
+  "name": "Vortex Orb"
+ },
+ {
+  "code": "obf",
+  "name": "Dimensional Shard"
+ },
+ {
+  "code": "opl",
+  "name": "Fulminating Potion"
+ },
+ {
+  "code": "opm",
+  "name": "Exploding Potion"
+ },
+ {
+  "code": "ops",
+  "name": "Oil Potion"
+ },
+ {
+  "code": "pa1",
+  "name": "Targe"
+ },
+ {
+  "code": "pa2",
+  "name": "Rondache"
+ },
+ {
+  "code": "pa3",
+  "name": "Heraldic Shield"
+ },
+ {
+  "code": "pa4",
+  "name": "Aerin Shield"
+ },
+ {
+  "code": "pa5",
+  "name": "Crown Shield"
+ },
+ {
+  "code": "pa6",
+  "name": "Akaran Targe"
+ },
+ {
+  "code": "pa7",
+  "name": "Akaran Rondache"
+ },
+ {
+  "code": "pa8",
+  "name": "Protector Shield"
+ },
+ {
+  "code": "pa9",
+  "name": "Gilded Shield"
+ },
+ {
+  "code": "paa",
+  "name": "Royal Shield"
+ },
+ {
+  "code": "pab",
+  "name": "Sacred Targe"
+ },
+ {
+  "code": "pac",
+  "name": "Sacred Rondache"
+ },
+ {
+  "code": "pad",
+  "name": "Kurast Shield"
+ },
+ {
+  "code": "pae",
+  "name": "Zakarum Shield"
+ },
+ {
+  "code": "paf",
+  "name": "Vortex Shield"
+ },
+ {
+  "code": "pax",
+  "name": "Poleaxe"
+ },
+ {
+  "code": "pik",
+  "name": "Pike"
+ },
+ {
+  "code": "pil",
+  "name": "Pilum"
+ },
+ {
+  "code": "pk1",
+  "name": "Key of Terror"
+ },
+ {
+  "code": "pk2",
+  "name": "Key of Hate"
+ },
+ {
+  "code": "pk3",
+  "name": "Key of Destruction"
+ },
+ {
+  "code": "plt",
+  "name": "Plate Mail"
+ },
+ {
+  "code": "qbr",
+  "name": "Khalim's Brain"
+ },
+ {
+  "code": "qey",
+  "name": "Khalim's Eye"
+ },
+ {
+  "code": "qf1",
+  "name": "Khalim's Flail"
+ },
+ {
+  "code": "qf2",
+  "name": "Khalim's Will"
+ },
+ {
+  "code": "qhr",
+  "name": "Khalim's Heart"
+ },
+ {
+  "code": "qll",
+  "name": "Quill"
+ },
+ {
+  "code": "qui",
+  "name": "Quilted Armor"
+ },
+ {
+  "code": "r01",
+  "name": "El Rune"
+ },
+ {
+  "code": "r02",
+  "name": "Eld Rune"
+ },
+ {
+  "code": "r03",
+  "name": "Tir Rune"
+ },
+ {
+  "code": "r04",
+  "name": "Nef Rune"
+ },
+ {
+  "code": "r05",
+  "name": "Eth Rune"
+ },
+ {
+  "code": "r06",
+  "name": "Ith Rune"
+ },
+ {
+  "code": "r07",
+  "name": "Tal Rune"
+ },
+ {
+  "code": "r08",
+  "name": "Ral Rune"
+ },
+ {
+  "code": "r09",
+  "name": "Ort Rune"
+ },
+ {
+  "code": "r10",
+  "name": "Thul Rune"
+ },
+ {
+  "code": "r11",
+  "name": "Amn Rune"
+ },
+ {
+  "code": "r12",
+  "name": "Sol Rune"
+ },
+ {
+  "code": "r13",
+  "name": "Shael Rune"
+ },
+ {
+  "code": "r14",
+  "name": "Dol Rune"
+ },
+ {
+  "code": "r15",
+  "name": "Hel Rune"
+ },
+ {
+  "code": "r16",
+  "name": "Io Rune"
+ },
+ {
+  "code": "r17",
+  "name": "Lum Rune"
+ },
+ {
+  "code": "r18",
+  "name": "Ko Rune"
+ },
+ {
+  "code": "r19",
+  "name": "Fal Rune"
+ },
+ {
+  "code": "r20",
+  "name": "Lem Rune"
+ },
+ {
+  "code": "r21",
+  "name": "Pul Rune"
+ },
+ {
+  "code": "r22",
+  "name": "Um Rune"
+ },
+ {
+  "code": "r23",
+  "name": "Mal Rune"
+ },
+ {
+  "code": "r24",
+  "name": "Ist Rune"
+ },
+ {
+  "code": "r25",
+  "name": "Gul Rune"
+ },
+ {
+  "code": "r26",
+  "name": "Vex Rune"
+ },
+ {
+  "code": "r27",
+  "name": "Ohm Rune"
+ },
+ {
+  "code": "r28",
+  "name": "Lo Rune"
+ },
+ {
+  "code": "r29",
+  "name": "Sur Rune"
+ },
+ {
+  "code": "r30",
+  "name": "Ber Rune"
+ },
+ {
+  "code": "r31",
+  "name": "Jah Rune"
+ },
+ {
+  "code": "r32",
+  "name": "Cham Rune"
+ },
+ {
+  "code": "r33",
+  "name": "Zod Rune"
+ },
+ {
+  "code": "rin",
+  "name": "Ring"
+ },
+ {
+  "code": "rng",
+  "name": "Ring Mail"
+ },
+ {
+  "code": "rpl",
+  "name": "Large Red Potion"
+ },
+ {
+  "code": "rps",
+  "name": "Small Red Potion"
+ },
+ {
+  "code": "rvl",
+  "name": "Full Rejuvenation Potion"
+ },
+ {
+  "code": "rvs",
+  "name": "Rejuvenation Potion"
+ },
+ {
+  "code": "rxb",
+  "name": "Repeating Crossbow"
+ },
+ {
+  "code": "sbb",
+  "name": "Short Battle Bow"
+ },
+ {
+  "code": "sbr",
+  "name": "Sabre"
+ },
+ {
+  "code": "sbw",
+  "name": "Short Bow"
+ },
+ {
+  "code": "scl",
+  "name": "Scale Mail"
+ },
+ {
+  "code": "scm",
+  "name": "Scimitar"
+ },
+ {
+  "code": "scp",
+  "name": "Scepter"
+ },
+ {
+  "code": "scy",
+  "name": "Scythe"
+ },
+ {
+  "code": "scz",
+  "name": "Scalp"
+ },
+ {
+  "code": "skc",
+  "name": "Chipped Skull"
+ },
+ {
+  "code": "skf",
+  "name": "Flawed Skull"
+ },
+ {
+  "code": "skl",
+  "name": "Flawless Skull"
+ },
+ {
+  "code": "skp",
+  "name": "Skull Cap"
+ },
+ {
+  "code": "skr",
+  "name": "Scissors Katar"
+ },
+ {
+  "code": "sku",
+  "name": "Skull"
+ },
+ {
+  "code": "skz",
+  "name": "Perfect Skull"
+ },
+ {
+  "code": "sml",
+  "name": "Small Shield"
+ },
+ {
+  "code": "sol",
+  "name": "Soul"
+ },
+ {
+  "code": "spc",
+  "name": "Spiked Club"
+ },
+ {
+  "code": "spe",
+  "name": "Spleen"
+ },
+ {
+  "code": "spk",
+  "name": "Spiked Shield"
+ },
+ {
+  "code": "spl",
+  "name": "Splint Mail"
+ },
+ {
+  "code": "spr",
+  "name": "Spear"
+ },
+ {
+  "code": "spt",
+  "name": "Spetum"
+ },
+ {
+  "code": "ssd",
+  "name": "Short Sword"
+ },
+ {
+  "code": "ssp",
+  "name": "Short Spear"
+ },
+ {
+  "code": "sst",
+  "name": "Short Staff"
+ },
+ {
+  "code": "std",
+  "name": "Ã¿c4Standard of Heroes"
+ },
+ {
+  "code": "stu",
+  "name": "Studded Leather"
+ },
+ {
+  "code": "swb",
+  "name": "Short War Bow"
+ },
+ {
+  "code": "tal",
+  "name": "Tail"
+ },
+ {
+  "code": "tax",
+  "name": "Throwing Axe"
+ },
+ {
+  "code": "tbk",
+  "name": "Tome of Town Portal"
+ },
+ {
+  "code": "tbk2",
+  "name": "Tome of Town Portal"
+ },
+ {
+  "code": "tbl",
+  "name": "Heavy Belt"
+ },
+ {
+  "code": "tbt",
+  "name": "Light Plated Boots"
+ },
+ {
+  "code": "tch",
+  "name": "Torch"
+ },
+ {
+  "code": "tes",
+  "name": "Twisted Essence of Suffering"
+ },
+ {
+  "code": "tgl",
+  "name": "Light Gauntlets"
+ },
+ {
+  "code": "tkf",
+  "name": "Throwing Knife"
+ },
+ {
+  "code": "toa",
+  "name": "Token of Absolution"
+ },
+ {
+  "code": "toa2",
+  "name": "Token of Liberation"
+ },
+ {
+  "code": "tow",
+  "name": "Tower Shield"
+ },
+ {
+  "code": "tr1",
+  "name": "Horadric Scroll"
+ },
+ {
+  "code": "tr2",
+  "name": "Right Click to Cast\nScroll of Resistance"
+ },
+ {
+  "code": "tri",
+  "name": "Trident"
+ },
+ {
+  "code": "tsc",
+  "name": "Scroll of Town Portal"
+ },
+ {
+  "code": "tsp",
+  "name": "Throwing Spear"
+ },
+ {
+  "code": "uap",
+  "name": "Shako"
+ },
+ {
+  "code": "uar",
+  "name": "Sacred Armor"
+ },
+ {
+  "code": "ucl",
+  "name": "Loricated Mail"
+ },
+ {
+  "code": "uea",
+  "name": "Wyrmhide"
+ },
+ {
+  "code": "uh9",
+  "name": "Bone Visage"
+ },
+ {
+  "code": "uhb",
+  "name": "Myrmidon Greaves"
+ },
+ {
+  "code": "uhc",
+  "name": "Colossus Girdle"
+ },
+ {
+  "code": "uhg",
+  "name": "Ogre Gauntlets"
+ },
+ {
+  "code": "uhl",
+  "name": "Giant Conch"
+ },
+ {
+  "code": "uhm",
+  "name": "Spired Helm"
+ },
+ {
+  "code": "uhn",
+  "name": "Boneweave"
+ },
+ {
+  "code": "uit",
+  "name": "Monarch"
+ },
+ {
+  "code": "ukp",
+  "name": "Hydraskull"
+ },
+ {
+  "code": "ula",
+  "name": "Scarab Husk"
+ },
+ {
+  "code": "ulb",
+  "name": "Wyrmhide Boots"
+ },
+ {
+  "code": "ulc",
+  "name": "Spiderweb Sash"
+ },
+ {
+  "code": "uld",
+  "name": "Kraken Shell"
+ },
+ {
+  "code": "ulg",
+  "name": "Bramble Mitts"
+ },
+ {
+  "code": "ulm",
+  "name": "Armet"
+ },
+ {
+  "code": "ult",
+  "name": "Hellforge Plate"
+ },
+ {
+  "code": "umb",
+  "name": "Boneweave Boots"
+ },
+ {
+  "code": "umc",
+  "name": "Mithril Coil"
+ },
+ {
+  "code": "umg",
+  "name": "Vambraces"
+ },
+ {
+  "code": "uml",
+  "name": "Luna"
+ },
+ {
+  "code": "ung",
+  "name": "Diamond Mail"
+ },
+ {
+  "code": "uow",
+  "name": "Aegis"
+ },
+ {
+  "code": "upk",
+  "name": "Blade Barrier"
+ },
+ {
+  "code": "upl",
+  "name": "Balrog Skin"
+ },
+ {
+  "code": "urg",
+  "name": "Hyperion"
+ },
+ {
+  "code": "urn",
+  "name": "Corona"
+ },
+ {
+  "code": "urs",
+  "name": "Great Hauberk"
+ },
+ {
+  "code": "ush",
+  "name": "Troll Nest"
+ },
+ {
+  "code": "usk",
+  "name": "Demonhead"
+ },
+ {
+  "code": "utb",
+  "name": "Mirrored Boots"
+ },
+ {
+  "code": "utc",
+  "name": "Troll Belt"
+ },
+ {
+  "code": "utg",
+  "name": "Crusader Gauntlets"
+ },
+ {
+  "code": "uth",
+  "name": "Lacquered Plate"
+ },
+ {
+  "code": "utp",
+  "name": "Archon Plate"
+ },
+ {
+  "code": "uts",
+  "name": "Ward"
+ },
+ {
+  "code": "utu",
+  "name": "Wire Fleece"
+ },
+ {
+  "code": "uuc",
+  "name": "Heater"
+ },
+ {
+  "code": "uui",
+  "name": "Dusk Shroud"
+ },
+ {
+  "code": "uul",
+  "name": "Shadow Plate"
+ },
+ {
+  "code": "uvb",
+  "name": "Scarabshell Boots"
+ },
+ {
+  "code": "uvc",
+  "name": "Vampirefang Belt"
+ },
+ {
+  "code": "uvg",
+  "name": "Vampirebone Gloves"
+ },
+ {
+  "code": "v10",
+  "name": "Valkyrie Gloves10"
+ },
+ {
+  "code": "v11",
+  "name": "Valkyrie Gloves11"
+ },
+ {
+  "code": "v12",
+  "name": "Valkyrie Gloves12"
+ },
+ {
+  "code": "v13",
+  "name": "Valkyrie Gloves13"
+ },
+ {
+  "code": "v14",
+  "name": "Valkyrie Gloves14"
+ },
+ {
+  "code": "v15",
+  "name": "Valkyrie Gloves15"
+ },
+ {
+  "code": "v16",
+  "name": "Valkyrie Gloves16"
+ },
+ {
+  "code": "v17",
+  "name": "Valkyrie Gloves17"
+ },
+ {
+  "code": "v18",
+  "name": "Valkyrie Gloves18"
+ },
+ {
+  "code": "v19",
+  "name": "Valkyrie Gloves19"
+ },
+ {
+  "code": "v20",
+  "name": "Valkyrie Gloves20"
+ },
+ {
+  "code": "v21",
+  "name": "Valkyrie Gloves21"
+ },
+ {
+  "code": "v22",
+  "name": "Valkyrie Gloves22"
+ },
+ {
+  "code": "v23",
+  "name": "Valkyrie Gloves23"
+ },
+ {
+  "code": "v24",
+  "name": "Valkyrie Gloves24"
+ },
+ {
+  "code": "v25",
+  "name": "Valkyrie Gloves25"
+ },
+ {
+  "code": "v26",
+  "name": "Valkyrie Gloves26"
+ },
+ {
+  "code": "v27",
+  "name": "Valkyrie Gloves27"
+ },
+ {
+  "code": "v28",
+  "name": "Valkyrie Gloves28"
+ },
+ {
+  "code": "v29",
+  "name": "Valkyrie Gloves29"
+ },
+ {
+  "code": "v30",
+  "name": "Valkyrie Gloves30"
+ },
+ {
+  "code": "v31",
+  "name": "Valkyrie Gloves31"
+ },
+ {
+  "code": "v32",
+  "name": "Valkyrie Gloves32"
+ },
+ {
+  "code": "v33",
+  "name": "Valkyrie Gloves33"
+ },
+ {
+  "code": "v34",
+  "name": "Valkyrie Gloves34"
+ },
+ {
+  "code": "v35",
+  "name": "Valkyrie Gloves35"
+ },
+ {
+  "code": "v36",
+  "name": "Valkyrie Gloves36"
+ },
+ {
+  "code": "v37",
+  "name": "Valkyrie Gloves37"
+ },
+ {
+  "code": "v38",
+  "name": "Valkyrie Gloves38"
+ },
+ {
+  "code": "v39",
+  "name": "Valkyrie Gloves39"
+ },
+ {
+  "code": "vbl",
+  "name": "Light Belt"
+ },
+ {
+  "code": "vbt",
+  "name": "Heavy Boots"
+ },
+ {
+  "code": "vgl",
+  "name": "Heavy Gloves"
+ },
+ {
+  "code": "vip",
+  "name": "Amulet of the Viper"
+ },
+ {
+  "code": "vk1",
+  "name": "Valkyrie Gloves1"
+ },
+ {
+  "code": "vk2",
+  "name": "Valkyrie Gloves2"
+ },
+ {
+  "code": "vk3",
+  "name": "Valkyrie Gloves3"
+ },
+ {
+  "code": "vk4",
+  "name": "Valkyrie Gloves4"
+ },
+ {
+  "code": "vk5",
+  "name": "Valkyrie Gloves5"
+ },
+ {
+  "code": "vk6",
+  "name": "Valkyrie Gloves6"
+ },
+ {
+  "code": "vk7",
+  "name": "Valkyrie Gloves7"
+ },
+ {
+  "code": "vk8",
+  "name": "Valkyrie Gloves8"
+ },
+ {
+  "code": "vk9",
+  "name": "Valkyrie Gloves9"
+ },
+ {
+  "code": "vou",
+  "name": "Voulge"
+ },
+ {
+  "code": "vps",
+  "name": "Stamina Potion"
+ },
+ {
+  "code": "wax",
+  "name": "War Axe"
+ },
+ {
+  "code": "whm",
+  "name": "War Hammer"
+ },
+ {
+  "code": "wms",
+  "name": "Thawing Potion"
+ },
+ {
+  "code": "wnd",
+  "name": "Wand"
+ },
+ {
+  "code": "wrb",
+  "name": "Wrist Blade"
+ },
+ {
+  "code": "wsc",
+  "name": "War Scythe"
+ },
+ {
+  "code": "wsd",
+  "name": "War Sword"
+ },
+ {
+  "code": "wsp",
+  "name": "War Scepter"
+ },
+ {
+  "code": "wst",
+  "name": "War Staff"
+ },
+ {
+  "code": "xap",
+  "name": "War Hat"
+ },
+ {
+  "code": "xar",
+  "name": "Ornate Plate"
+ },
+ {
+  "code": "xcl",
+  "name": "Tigulated Mail"
+ },
+ {
+  "code": "xea",
+  "name": "Serpentskin Armor"
+ },
+ {
+  "code": "xh9",
+  "name": "Grim Helm"
+ },
+ {
+  "code": "xhb",
+  "name": "War Boots"
+ },
+ {
+  "code": "xhg",
+  "name": "War Gaunlets"
+ },
+ {
+  "code": "xhl",
+  "name": "Basinet"
+ },
+ {
+  "code": "xhm",
+  "name": "Winged helm"
+ },
+ {
+  "code": "xhn",
+  "name": "Mesh Armor"
+ },
+ {
+  "code": "xit",
+  "name": "Dragon Shield"
+ },
+ {
+  "code": "xkp",
+  "name": "Sallet"
+ },
+ {
+  "code": "xla",
+  "name": "Demonhide Armor"
+ },
+ {
+  "code": "xlb",
+  "name": "Demonhide Boots"
+ },
+ {
+  "code": "xld",
+  "name": "Sharktooth Armor"
+ },
+ {
+  "code": "xlg",
+  "name": "Demonhide Gloves"
+ },
+ {
+  "code": "xlm",
+  "name": "Casque"
+ },
+ {
+  "code": "xlt",
+  "name": "Templar Coat"
+ },
+ {
+  "code": "xmb",
+  "name": "Mesh Boots"
+ },
+ {
+  "code": "xmg",
+  "name": "Heavy Bracers"
+ },
+ {
+  "code": "xml",
+  "name": "Round Shield"
+ },
+ {
+  "code": "xng",
+  "name": "Linked Mail"
+ },
+ {
+  "code": "xow",
+  "name": "Pavise"
+ },
+ {
+  "code": "xpk",
+  "name": "Barbed Shield"
+ },
+ {
+  "code": "xpl",
+  "name": "Russet Armor"
+ },
+ {
+  "code": "xrg",
+  "name": "Scutum"
+ },
+ {
+  "code": "xrn",
+  "name": "Grand Crown"
+ },
+ {
+  "code": "xrs",
+  "name": "Cuirass"
+ },
+ {
+  "code": "xsh",
+  "name": "Grim Shield"
+ },
+ {
+  "code": "xsk",
+  "name": "Death Mask"
+ },
+ {
+  "code": "xtb",
+  "name": "Battle Boots"
+ },
+ {
+  "code": "xtg",
+  "name": "Battle Gauntlets"
+ },
+ {
+  "code": "xth",
+  "name": "Embossed Plate"
+ },
+ {
+  "code": "xtp",
+  "name": "Mage Plate"
+ },
+ {
+  "code": "xts",
+  "name": "Ancient Shield"
+ },
+ {
+  "code": "xtu",
+  "name": "Trellised Armor"
+ },
+ {
+  "code": "xuc",
+  "name": "Defender"
+ },
+ {
+  "code": "xui",
+  "name": "Ghost Armor"
+ },
+ {
+  "code": "xul",
+  "name": "Chaos Armor"
+ },
+ {
+  "code": "xvb",
+  "name": "Sharkskin Boots"
+ },
+ {
+  "code": "xvg",
+  "name": "Sharkskin Gloves"
+ },
+ {
+  "code": "xxz",
+  "name": "Spear"
+ },
+ {
+  "code": "xyz",
+  "name": "Right Click to permanently add 20 to Life\nPotion of Life"
+ },
+ {
+  "code": "xz2",
+  "name": "valkyrietorso"
+ },
+ {
+  "code": "xz3",
+  "name": "dopplezonglove"
+ },
+ {
+  "code": "xz4",
+  "name": "Short Bow"
+ },
+ {
+  "code": "yps",
+  "name": "Antidote Potion"
+ },
+ {
+  "code": "ywn",
+  "name": "Yew Wand"
+ },
+ {
+  "code": "zdk",
+  "name": "darkwandererglove"
+ },
+ {
+  "code": "zdz",
+  "name": "dclonearcherhelm"
+ },
+ {
+  "code": "zhb",
+  "name": "War Belt"
+ },
+ {
+  "code": "zkd",
+  "name": "barathumglove"
+ },
+ {
+  "code": "zlb",
+  "name": "Demonhide Sash"
+ },
+ {
+  "code": "zmb",
+  "name": "Mesh Belt"
+ },
+ {
+  "code": "ztb",
+  "name": "Battle Belt"
+ },
+ {
+  "code": "zvb",
+  "name": "Sharkskin Belt"
+ },
+ {
+  "code": "zzd",
+  "name": "dclonearcher"
+ },
+ {
+  "code": "zzm",
+  "name": "minions helm"
+ }
+]

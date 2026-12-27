@@ -56,7 +56,7 @@ EndIf[]
 
 ## Key variables (full list on the wiki Codes page)
 
-- Item codes: 3–4 lowercase letters (`tsc`, `rvs`, `r01`–`r33` runes, `amu`, `rin`, `jew`, `cm1`–`cm3` charms, `box`, `GOLD`).
+- Item codes: 3–4 lowercase letters (`tsc`, `rvs`, `r01`–`r33` runes, `amu`, `rin`, `jew`, `cm1`–`cm3` charms, `box`, `GOLD`). The full code→name table (747 codes from the game's Weapons/Armor/Misc files, names resolved from the ENG string tables with a name-column fallback) is in `tools/item_list.json`.
 - Quality: `NMAG MAG RARE SET UNI SYNTH CRAFT INF SUP ETH CORRUPTED RW`.
 - Grade: `NORM EXC ELT`. Classes: `BAR DIN DRU NEC SIN SOR ZON`.
 - Slots: `WEAPON ARMOR HELM CHEST SHIELD WEAPON BELT BOOTS CIRC GLOVES`.
@@ -64,7 +64,7 @@ EndIf[]
 - Values: `CLVL DIFF ILVL ALVL QLVL SOCK GOLD PRICE RES TOTALRES PERCENTILE DEF ED LIFE MANA STR DEX VIT ENR AR IAS FCR FHR FRW MFIND GFIND RUNETIER GEMTIER GEMGRADE MAPTIER POTIONTIER QTY TPSCROLLS IDSCROLLS AREALVL LEVEL NOTIFYLVL FILTERLVL PLRCLASS`.
 - Booleans: `ID ARMOR WEAPON POTION RUNE GEM MAP QUEST SPECIAL ETH ETHEREAL CRAFTED RARE MAG NMAG UNI SET SUP INF NORM EXC ELT HARDCORE GEMMED FOOLS SYNTH`.
 - Skills: `ALLSK`, `CLSK0`–`CLSK6` (class skills), `TABSK<id>` (tab skills; ids on wiki), `SK<id>` or `SKILL("Name")`, `OSKILL()`, `CHSK<id>`/`CHARGES()`, `CSKILLS(<class>[,tab])`, `CTCSKILL()`, `MAXSKILLS()`, `MAXOSKILLS()`.
-- Stat access: `STAT(<statid>,<param>)` for item stats (e.g. `STAT(7,0)` = +life, `STAT(39,0)` = fire res, `STAT(91,0)` = req%, `STAT(105,0)` = FCR); `CHARSTAT(<id>)` for character stats. The full ID→name table (340 stats, resolved from the game's `ItemStatCost.txt` plus the ENG string tables) is in `tools/item_stat_cost_names.json`: each entry has `id`, `stat` (key), and resolved `name`; two-part strings are joined with a single space and `%d`/`%s` placeholders are kept as-is. Common item stat ids: 0 str, 1 en, 2 dex, 3 vit, 7 maxhp, 9 maxmana, 19 tohit, 21/22 min/max damage, 39–46 resistances, 68 attack rate, 79 gold bonus, 80 magic find, 86 life on kill, 91 req%, 93 FBR(?), 96 FRW, 99 FHR, 102 FBR, 105 FCR, 110 poison resist len, 114 damage to mana.
+- Stat access: `STAT(<statid>,<param>)` for item stats (e.g. `STAT(7,0)` = +life, `STAT(39,0)` = fire res, `STAT(91,0)` = req%, `STAT(105,0)` = FCR); `CHARSTAT(<id>)` for character stats. The full ID→name table (340 stats, resolved from the game's `ItemStatCost.txt` plus the ENG string tables) is in `tools/stat_list.json`: each entry has `id`, `stat` (key), and resolved `name`; two-part strings are joined with a single space and `%d`/`%s` placeholders are kept as-is. Common item stat ids: 0 str, 1 en, 2 dex, 3 vit, 7 maxhp, 9 maxmana, 19 tohit, 21/22 min/max damage, 39–46 resistances, 68 attack rate, 79 gold bonus, 80 magic find, 86 life on kill, 91 req%, 93 FBR(?), 96 FRW, 99 FHR, 102 FBR, 105 FCR, 110 poison resist len, 114 damage to mana.
 - `STORAGE(<where>)`: `INV EQUIPPED STASH CUBE TRADE BELT MERC SHOP GAMBLE GROUND` (where the item is).
 - `FILTERLVL` / `NOTIFYLVL`: current in-game filter/notify level. `UNIQUE("Name")` matches a specific unique.
 
